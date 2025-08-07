@@ -1,0 +1,1001 @@
+client_id,business_type,client_input,budget,clarity_level,expected_output,suggested_features,suggested_stack
+C0001,Event Management,"I want a mobile app for my event management with features like Event scheduling, Budget calculator.",Medium,Clear,Mobile App,"Event scheduling, Budget calculator",React Native + Firebase
+C0002,Restaurant,I need something for my restaurant business. Can you help me?,High,Vague,Mobile App,"Table booking, Online payment",Flutter + Firebase
+C0003,Bookstore,"I want a mobile app for my bookstore with features like Book suggestions, Inventory tracking.",Low,Clear,Mobile App,"Book suggestions, Inventory tracking",React Native + Firebase
+C0004,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Medium,Vague,Mobile App,"Chat support, Client appointment",Flutter + Firebase
+C0005,Medical Clinic,"I want a mobile app for my medical clinic with features like Appointment system, Patient records.",Medium,Clear,Mobile App,"Appointment system, Patient records",React Native + Firebase
+C0006,Event Management,I need something for my event management business. Can you help me?,Medium,Vague,Desktop App,"Budget calculator, Client form",C# .NET + SQL Server
+C0007,Event Management,I need something for my event management business. Can you help me?,High,Vague,Web App,"Budget calculator, Client form",Laravel + Vue.js
+C0008,Restaurant,I need something for my restaurant business. Can you help me?,High,Vague,Desktop App,"Table booking, Menu ordering",C# .NET + SQL Server
+C0009,Bookstore,I need something for my bookstore business. Can you help me?,Low,Vague,Web App,"Inventory tracking, Online orders",Laravel + Vue.js
+C0010,School,"I want a web app for my school with features like Result generation, Student records.",High,Clear,Web App,"Result generation, Student records",Django + React
+C0011,Restaurant,I need something for my restaurant business. Can you help me?,Low,Vague,Web App,"Menu ordering, Table booking",Laravel + Vue.js
+C0012,E-commerce Store,"I want a mobile app for my e-commerce store with features like Payment gateway, Cart system.",High,Clear,Mobile App,"Payment gateway, Cart system",Flutter + Firebase
+C0013,Restaurant,I need something for my restaurant business. Can you help me?,High,Vague,Mobile App,"Table booking, Online payment",Flutter + Firebase
+C0014,Gym,"I want a web app for my gym with features like Workout tracker, Trainer scheduling.",Medium,Clear,Web App,"Workout tracker, Trainer scheduling",Laravel + Vue.js
+C0015,Gym,I need something for my gym business. Can you help me?,Low,Vague,Web App,"Trainer scheduling, Workout tracker",MERN Stack
+C0016,Medical Clinic,I need something for my medical clinic business. Can you help me?,Low,Vague,Desktop App,"Patient records, Appointment system",C# .NET + SQL Server
+C0017,Freelancing Service,"I want a mobile app for my freelancing service with features like Project board, Payment tracking.",High,Clear,Mobile App,"Project board, Payment tracking",Flutter + Firebase
+C0018,Medical Clinic,"I want a mobile app for my medical clinic with features like Prescription history, Patient records.",Low,Clear,Mobile App,"Prescription history, Patient records",React Native + Firebase
+C0019,Medical Clinic,"I want a mobile app for my medical clinic with features like Patient records, Prescription history.",Medium,Clear,Mobile App,"Patient records, Prescription history",Flutter + Firebase
+C0020,Bookstore,"I want a desktop app for my bookstore with features like Inventory tracking, Online orders.",Medium,Clear,Desktop App,"Inventory tracking, Online orders",Electron + Node.js
+C0021,Gym,"I want a desktop app for my gym with features like Workout tracker, Member login.",High,Clear,Desktop App,"Workout tracker, Member login",JavaFX + MySQL
+C0022,E-commerce Store,"I want a mobile app for my e-commerce store with features like Product listing, Payment gateway.",High,Clear,Mobile App,"Product listing, Payment gateway",Kotlin + Node.js
+C0023,Medical Clinic,"I want a web app for my medical clinic with features like Appointment system, Prescription history.",High,Clear,Web App,"Appointment system, Prescription history",Django + React
+C0024,Gym,I need something for my gym business. Can you help me?,Medium,Vague,Desktop App,"Member login, Workout tracker",JavaFX + MySQL
+C0025,Event Management,"I want a mobile app for my event management with features like Client form, Budget calculator.",Medium,Clear,Mobile App,"Client form, Budget calculator",React Native + Firebase
+C0026,Bookstore,I need something for my bookstore business. Can you help me?,Medium,Vague,Desktop App,"Online orders, Inventory tracking",C# .NET + SQL Server
+C0027,Restaurant,"I want a desktop app for my restaurant with features like Online payment, Menu ordering.",Low,Clear,Desktop App,"Online payment, Menu ordering",C# .NET + SQL Server
+C0028,Medical Clinic,I need something for my medical clinic business. Can you help me?,Low,Vague,Web App,"Appointment system, Patient records",MERN Stack
+C0029,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Low,Vague,Desktop App,"Cart system, Payment gateway",C# .NET + SQL Server
+C0030,Medical Clinic,I need something for my medical clinic business. Can you help me?,Medium,Vague,Desktop App,"Appointment system, Prescription history",Electron + Node.js
+C0031,Gym,I need something for my gym business. Can you help me?,Low,Vague,Desktop App,"Trainer scheduling, Member login",C# .NET + SQL Server
+C0032,Salon,I need something for my salon business. Can you help me?,Low,Vague,Mobile App,"Appointment booking, Push notifications",React Native + Firebase
+C0033,School,"I want a web app for my school with features like Result generation, Student records.",High,Clear,Web App,"Result generation, Student records",Laravel + Vue.js
+C0034,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Medium,Vague,Desktop App,"Product listing, Cart system",C# .NET + SQL Server
+C0035,Salon,I need something for my salon business. Can you help me?,Medium,Vague,Mobile App,"Appointment booking, Staff management",React Native + Firebase
+C0036,School,I need something for my school business. Can you help me?,Low,Vague,Desktop App,"Result generation, Attendance system",C# .NET + SQL Server
+C0037,Medical Clinic,"I want a web app for my medical clinic with features like Prescription history, Appointment system.",High,Clear,Web App,"Prescription history, Appointment system",Laravel + Vue.js
+C0038,School,I need something for my school business. Can you help me?,High,Vague,Mobile App,"Student records, Attendance system",React Native + Firebase
+C0039,Consultancy Agency,"I want a web app for my consultancy agency with features like Chat support, Document upload.",High,Clear,Web App,"Chat support, Document upload",MERN Stack
+C0040,Gym,"I want a mobile app for my gym with features like Member login, Trainer scheduling.",High,Clear,Mobile App,"Member login, Trainer scheduling",Kotlin + Node.js
+C0041,Salon,I need something for my salon business. Can you help me?,High,Vague,Web App,"Staff management, Push notifications",Django + React
+C0042,Consultancy Agency,"I want a desktop app for my consultancy agency with features like Chat support, Document upload.",Low,Clear,Desktop App,"Chat support, Document upload",Electron + Node.js
+C0043,Medical Clinic,"I want a web app for my medical clinic with features like Appointment system, Patient records.",Low,Clear,Web App,"Appointment system, Patient records",Django + React
+C0044,Freelancing Service,I need something for my freelancing service business. Can you help me?,Medium,Vague,Mobile App,"Chat system, Payment tracking",React Native + Firebase
+C0045,Event Management,I need something for my event management business. Can you help me?,Medium,Vague,Web App,"Client form, Budget calculator",MERN Stack
+C0046,Medical Clinic,I need something for my medical clinic business. Can you help me?,Low,Vague,Desktop App,"Patient records, Prescription history",JavaFX + MySQL
+C0047,Event Management,I need something for my event management business. Can you help me?,Medium,Vague,Desktop App,"Client form, Budget calculator",Electron + Node.js
+C0048,School,I need something for my school business. Can you help me?,Low,Vague,Web App,"Result generation, Student records",MERN Stack
+C0049,Consultancy Agency,"I want a desktop app for my consultancy agency with features like Document upload, Client appointment.",Low,Clear,Desktop App,"Document upload, Client appointment",Electron + Node.js
+C0050,Restaurant,"I want a desktop app for my restaurant with features like Online payment, Menu ordering.",Low,Clear,Desktop App,"Online payment, Menu ordering",Electron + Node.js
+C0051,Freelancing Service,I need something for my freelancing service business. Can you help me?,Low,Vague,Web App,"Project board, Payment tracking",MERN Stack
+C0052,School,I need something for my school business. Can you help me?,High,Vague,Desktop App,"Attendance system, Student records",C# .NET + SQL Server
+C0053,Gym,I need something for my gym business. Can you help me?,High,Vague,Web App,"Trainer scheduling, Workout tracker",Laravel + Vue.js
+C0054,Salon,"I want a web app for my salon with features like Push notifications, Appointment booking.",Low,Clear,Web App,"Push notifications, Appointment booking",Laravel + Vue.js
+C0055,Medical Clinic,"I want a web app for my medical clinic with features like Appointment system, Prescription history.",High,Clear,Web App,"Appointment system, Prescription history",MERN Stack
+C0056,Restaurant,I need something for my restaurant business. Can you help me?,High,Vague,Mobile App,"Online payment, Table booking",React Native + Firebase
+C0057,Medical Clinic,I need something for my medical clinic business. Can you help me?,Medium,Vague,Mobile App,"Prescription history, Appointment system",React Native + Firebase
+C0058,Restaurant,I need something for my restaurant business. Can you help me?,Medium,Vague,Desktop App,"Table booking, Online payment",JavaFX + MySQL
+C0059,School,"I want a desktop app for my school with features like Result generation, Attendance system.",Low,Clear,Desktop App,"Result generation, Attendance system",JavaFX + MySQL
+C0060,Salon,I need something for my salon business. Can you help me?,High,Vague,Mobile App,"Push notifications, Appointment booking",Flutter + Firebase
+C0061,Medical Clinic,"I want a desktop app for my medical clinic with features like Appointment system, Patient records.",Medium,Clear,Desktop App,"Appointment system, Patient records",Electron + Node.js
+C0062,Medical Clinic,I need something for my medical clinic business. Can you help me?,Low,Vague,Web App,"Appointment system, Prescription history",Django + React
+C0063,Medical Clinic,"I want a mobile app for my medical clinic with features like Prescription history, Appointment system.",High,Clear,Mobile App,"Prescription history, Appointment system",React Native + Firebase
+C0064,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,High,Vague,Mobile App,"Chat support, Document upload",Flutter + Firebase
+C0065,Gym,"I want a desktop app for my gym with features like Trainer scheduling, Workout tracker.",Medium,Clear,Desktop App,"Trainer scheduling, Workout tracker",Electron + Node.js
+C0066,Gym,I need something for my gym business. Can you help me?,Medium,Vague,Mobile App,"Workout tracker, Trainer scheduling",Kotlin + Node.js
+C0067,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,High,Vague,Desktop App,"Document upload, Client appointment",C# .NET + SQL Server
+C0068,Freelancing Service,I need something for my freelancing service business. Can you help me?,Low,Vague,Mobile App,"Chat system, Payment tracking",Kotlin + Node.js
+C0069,Freelancing Service,"I want a desktop app for my freelancing service with features like Payment tracking, Project board.",High,Clear,Desktop App,"Payment tracking, Project board",C# .NET + SQL Server
+C0070,Freelancing Service,"I want a mobile app for my freelancing service with features like Project board, Payment tracking.",Medium,Clear,Mobile App,"Project board, Payment tracking",Kotlin + Node.js
+C0071,Bookstore,"I want a web app for my bookstore with features like Online orders, Book suggestions.",Low,Clear,Web App,"Online orders, Book suggestions",Django + React
+C0072,Gym,"I want a web app for my gym with features like Workout tracker, Trainer scheduling.",Medium,Clear,Web App,"Workout tracker, Trainer scheduling",Django + React
+C0073,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Medium,Vague,Web App,"Product listing, Payment gateway",Django + React
+C0074,School,"I want a desktop app for my school with features like Student records, Result generation.",High,Clear,Desktop App,"Student records, Result generation",JavaFX + MySQL
+C0075,Medical Clinic,"I want a desktop app for my medical clinic with features like Patient records, Prescription history.",Low,Clear,Desktop App,"Patient records, Prescription history",Electron + Node.js
+C0076,Medical Clinic,I need something for my medical clinic business. Can you help me?,Low,Vague,Mobile App,"Appointment system, Patient records",React Native + Firebase
+C0077,E-commerce Store,"I want a mobile app for my e-commerce store with features like Payment gateway, Cart system.",Medium,Clear,Mobile App,"Payment gateway, Cart system",React Native + Firebase
+C0078,Bookstore,"I want a mobile app for my bookstore with features like Online orders, Book suggestions.",Low,Clear,Mobile App,"Online orders, Book suggestions",React Native + Firebase
+C0079,Restaurant,I need something for my restaurant business. Can you help me?,Low,Vague,Web App,"Menu ordering, Online payment",Laravel + Vue.js
+C0080,Bookstore,"I want a web app for my bookstore with features like Inventory tracking, Online orders.",Medium,Clear,Web App,"Inventory tracking, Online orders",Django + React
+C0081,Freelancing Service,"I want a desktop app for my freelancing service with features like Project board, Chat system.",High,Clear,Desktop App,"Project board, Chat system",JavaFX + MySQL
+C0082,Restaurant,"I want a mobile app for my restaurant with features like Menu ordering, Online payment.",Medium,Clear,Mobile App,"Menu ordering, Online payment",Kotlin + Node.js
+C0083,Restaurant,I need something for my restaurant business. Can you help me?,Low,Vague,Web App,"Menu ordering, Table booking",Laravel + Vue.js
+C0084,Bookstore,I need something for my bookstore business. Can you help me?,Low,Vague,Web App,"Book suggestions, Inventory tracking",Django + React
+C0085,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Low,Vague,Desktop App,"Client appointment, Chat support",Electron + Node.js
+C0086,Freelancing Service,"I want a desktop app for my freelancing service with features like Payment tracking, Chat system.",Low,Clear,Desktop App,"Payment tracking, Chat system",C# .NET + SQL Server
+C0087,Bookstore,I need something for my bookstore business. Can you help me?,Low,Vague,Web App,"Online orders, Inventory tracking",Django + React
+C0088,School,I need something for my school business. Can you help me?,Low,Vague,Web App,"Attendance system, Student records",Laravel + Vue.js
+C0089,Event Management,"I want a desktop app for my event management with features like Budget calculator, Client form.",Low,Clear,Desktop App,"Budget calculator, Client form",C# .NET + SQL Server
+C0090,E-commerce Store,"I want a mobile app for my e-commerce store with features like Product listing, Cart system.",Low,Clear,Mobile App,"Product listing, Cart system",Flutter + Firebase
+C0091,Bookstore,"I want a desktop app for my bookstore with features like Online orders, Inventory tracking.",Low,Clear,Desktop App,"Online orders, Inventory tracking",C# .NET + SQL Server
+C0092,School,"I want a web app for my school with features like Student records, Attendance system.",High,Clear,Web App,"Student records, Attendance system",Laravel + Vue.js
+C0093,Event Management,"I want a mobile app for my event management with features like Event scheduling, Budget calculator.",Low,Clear,Mobile App,"Event scheduling, Budget calculator",React Native + Firebase
+C0094,Bookstore,"I want a desktop app for my bookstore with features like Book suggestions, Inventory tracking.",Low,Clear,Desktop App,"Book suggestions, Inventory tracking",C# .NET + SQL Server
+C0095,Consultancy Agency,"I want a desktop app for my consultancy agency with features like Client appointment, Chat support.",High,Clear,Desktop App,"Client appointment, Chat support",Electron + Node.js
+C0096,Restaurant,"I want a desktop app for my restaurant with features like Table booking, Menu ordering.",Medium,Clear,Desktop App,"Table booking, Menu ordering",C# .NET + SQL Server
+C0097,Gym,I need something for my gym business. Can you help me?,Low,Vague,Desktop App,"Trainer scheduling, Workout tracker",C# .NET + SQL Server
+C0098,Salon,"I want a mobile app for my salon with features like Appointment booking, Push notifications.",High,Clear,Mobile App,"Appointment booking, Push notifications",Kotlin + Node.js
+C0099,Event Management,"I want a mobile app for my event management with features like Client form, Budget calculator.",Low,Clear,Mobile App,"Client form, Budget calculator",Flutter + Firebase
+C0100,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,High,Vague,Mobile App,"Chat support, Client appointment",Flutter + Firebase
+C0101,School,I need something for my school business. Can you help me?,Medium,Vague,Web App,"Result generation, Attendance system",MERN Stack
+C0102,E-commerce Store,"I want a web app for my e-commerce store with features like Payment gateway, Cart system.",Medium,Clear,Web App,"Payment gateway, Cart system",Laravel + Vue.js
+C0103,Salon,"I want a web app for my salon with features like Push notifications, Staff management.",Low,Clear,Web App,"Push notifications, Staff management",Laravel + Vue.js
+C0104,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Medium,Vague,Desktop App,"Client appointment, Chat support",Electron + Node.js
+C0105,Event Management,"I want a desktop app for my event management with features like Client form, Budget calculator.",Low,Clear,Desktop App,"Client form, Budget calculator",Electron + Node.js
+C0106,Restaurant,I need something for my restaurant business. Can you help me?,Medium,Vague,Web App,"Table booking, Menu ordering",Laravel + Vue.js
+C0107,Salon,"I want a desktop app for my salon with features like Staff management, Push notifications.",Medium,Clear,Desktop App,"Staff management, Push notifications",JavaFX + MySQL
+C0108,Event Management,"I want a mobile app for my event management with features like Event scheduling, Client form.",Medium,Clear,Mobile App,"Event scheduling, Client form",Flutter + Firebase
+C0109,Bookstore,I need something for my bookstore business. Can you help me?,Low,Vague,Web App,"Online orders, Inventory tracking",MERN Stack
+C0110,Restaurant,I need something for my restaurant business. Can you help me?,High,Vague,Desktop App,"Online payment, Menu ordering",JavaFX + MySQL
+C0111,Freelancing Service,"I want a desktop app for my freelancing service with features like Chat system, Payment tracking.",Medium,Clear,Desktop App,"Chat system, Payment tracking",JavaFX + MySQL
+C0112,Freelancing Service,I need something for my freelancing service business. Can you help me?,High,Vague,Desktop App,"Project board, Payment tracking",JavaFX + MySQL
+C0113,Restaurant,I need something for my restaurant business. Can you help me?,Medium,Vague,Desktop App,"Menu ordering, Table booking",JavaFX + MySQL
+C0114,Medical Clinic,I need something for my medical clinic business. Can you help me?,Medium,Vague,Mobile App,"Patient records, Appointment system",Kotlin + Node.js
+C0115,School,I need something for my school business. Can you help me?,High,Vague,Web App,"Attendance system, Result generation",MERN Stack
+C0116,School,I need something for my school business. Can you help me?,High,Vague,Mobile App,"Attendance system, Student records",Kotlin + Node.js
+C0117,Salon,"I want a mobile app for my salon with features like Staff management, Appointment booking.",Medium,Clear,Mobile App,"Staff management, Appointment booking",Kotlin + Node.js
+C0118,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,High,Vague,Web App,"Chat support, Client appointment",Django + React
+C0119,Restaurant,"I want a desktop app for my restaurant with features like Menu ordering, Online payment.",Medium,Clear,Desktop App,"Menu ordering, Online payment",Electron + Node.js
+C0120,Event Management,"I want a desktop app for my event management with features like Event scheduling, Client form.",High,Clear,Desktop App,"Event scheduling, Client form",Electron + Node.js
+C0121,E-commerce Store,I need something for my e-commerce store business. Can you help me?,High,Vague,Web App,"Payment gateway, Product listing",MERN Stack
+C0122,Bookstore,I need something for my bookstore business. Can you help me?,Low,Vague,Desktop App,"Inventory tracking, Book suggestions",C# .NET + SQL Server
+C0123,Freelancing Service,"I want a mobile app for my freelancing service with features like Project board, Chat system.",Medium,Clear,Mobile App,"Project board, Chat system",Kotlin + Node.js
+C0124,Salon,I need something for my salon business. Can you help me?,Medium,Vague,Web App,"Push notifications, Appointment booking",Django + React
+C0125,Freelancing Service,I need something for my freelancing service business. Can you help me?,Medium,Vague,Mobile App,"Project board, Chat system",Kotlin + Node.js
+C0126,Consultancy Agency,"I want a mobile app for my consultancy agency with features like Chat support, Client appointment.",Medium,Clear,Mobile App,"Chat support, Client appointment",Flutter + Firebase
+C0127,Freelancing Service,I need something for my freelancing service business. Can you help me?,High,Vague,Desktop App,"Payment tracking, Chat system",Electron + Node.js
+C0128,Event Management,I need something for my event management business. Can you help me?,Low,Vague,Web App,"Budget calculator, Client form",MERN Stack
+C0129,Freelancing Service,"I want a desktop app for my freelancing service with features like Project board, Payment tracking.",Medium,Clear,Desktop App,"Project board, Payment tracking",Electron + Node.js
+C0130,Gym,"I want a web app for my gym with features like Trainer scheduling, Member login.",Medium,Clear,Web App,"Trainer scheduling, Member login",Django + React
+C0131,Bookstore,I need something for my bookstore business. Can you help me?,High,Vague,Web App,"Online orders, Book suggestions",Django + React
+C0132,Event Management,"I want a mobile app for my event management with features like Event scheduling, Budget calculator.",High,Clear,Mobile App,"Event scheduling, Budget calculator",Flutter + Firebase
+C0133,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Medium,Vague,Desktop App,"Chat support, Client appointment",Electron + Node.js
+C0134,Salon,I need something for my salon business. Can you help me?,Medium,Vague,Desktop App,"Staff management, Appointment booking",Electron + Node.js
+C0135,Bookstore,I need something for my bookstore business. Can you help me?,Low,Vague,Desktop App,"Book suggestions, Online orders",C# .NET + SQL Server
+C0136,Gym,I need something for my gym business. Can you help me?,High,Vague,Web App,"Trainer scheduling, Member login",Laravel + Vue.js
+C0137,Consultancy Agency,"I want a mobile app for my consultancy agency with features like Document upload, Chat support.",High,Clear,Mobile App,"Document upload, Chat support",Flutter + Firebase
+C0138,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Low,Vague,Web App,"Cart system, Payment gateway",MERN Stack
+C0139,Medical Clinic,I need something for my medical clinic business. Can you help me?,Low,Vague,Web App,"Patient records, Prescription history",Laravel + Vue.js
+C0140,Restaurant,"I want a web app for my restaurant with features like Table booking, Menu ordering.",High,Clear,Web App,"Table booking, Menu ordering",MERN Stack
+C0141,Restaurant,"I want a desktop app for my restaurant with features like Menu ordering, Online payment.",High,Clear,Desktop App,"Menu ordering, Online payment",Electron + Node.js
+C0142,School,I need something for my school business. Can you help me?,High,Vague,Mobile App,"Attendance system, Student records",Flutter + Firebase
+C0143,Event Management,I need something for my event management business. Can you help me?,Low,Vague,Desktop App,"Event scheduling, Budget calculator",C# .NET + SQL Server
+C0144,Medical Clinic,I need something for my medical clinic business. Can you help me?,Medium,Vague,Desktop App,"Appointment system, Prescription history",JavaFX + MySQL
+C0145,Event Management,I need something for my event management business. Can you help me?,Medium,Vague,Desktop App,"Client form, Event scheduling",JavaFX + MySQL
+C0146,Medical Clinic,I need something for my medical clinic business. Can you help me?,High,Vague,Mobile App,"Appointment system, Patient records",React Native + Firebase
+C0147,Medical Clinic,"I want a web app for my medical clinic with features like Patient records, Prescription history.",Low,Clear,Web App,"Patient records, Prescription history",Django + React
+C0148,Bookstore,"I want a web app for my bookstore with features like Online orders, Book suggestions.",Medium,Clear,Web App,"Online orders, Book suggestions",MERN Stack
+C0149,Restaurant,"I want a mobile app for my restaurant with features like Menu ordering, Table booking.",High,Clear,Mobile App,"Menu ordering, Table booking",Kotlin + Node.js
+C0150,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Low,Vague,Mobile App,"Product listing, Cart system",Kotlin + Node.js
+C0151,Medical Clinic,"I want a desktop app for my medical clinic with features like Prescription history, Appointment system.",High,Clear,Desktop App,"Prescription history, Appointment system",Electron + Node.js
+C0152,Event Management,I need something for my event management business. Can you help me?,High,Vague,Desktop App,"Event scheduling, Client form",C# .NET + SQL Server
+C0153,Salon,I need something for my salon business. Can you help me?,Medium,Vague,Web App,"Appointment booking, Push notifications",Laravel + Vue.js
+C0154,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Medium,Vague,Web App,"Cart system, Product listing",Django + React
+C0155,Gym,I need something for my gym business. Can you help me?,Medium,Vague,Mobile App,"Trainer scheduling, Workout tracker",Kotlin + Node.js
+C0156,Event Management,"I want a web app for my event management with features like Client form, Event scheduling.",Low,Clear,Web App,"Client form, Event scheduling",Laravel + Vue.js
+C0157,Bookstore,I need something for my bookstore business. Can you help me?,Low,Vague,Mobile App,"Book suggestions, Online orders",Flutter + Firebase
+C0158,Medical Clinic,I need something for my medical clinic business. Can you help me?,Medium,Vague,Web App,"Patient records, Appointment system",MERN Stack
+C0159,School,I need something for my school business. Can you help me?,Low,Vague,Mobile App,"Student records, Result generation",Kotlin + Node.js
+C0160,E-commerce Store,I need something for my e-commerce store business. Can you help me?,High,Vague,Desktop App,"Cart system, Payment gateway",Electron + Node.js
+C0161,Salon,I need something for my salon business. Can you help me?,Low,Vague,Mobile App,"Push notifications, Staff management",Flutter + Firebase
+C0162,School,"I want a web app for my school with features like Attendance system, Result generation.",High,Clear,Web App,"Attendance system, Result generation",MERN Stack
+C0163,Consultancy Agency,"I want a mobile app for my consultancy agency with features like Client appointment, Document upload.",Medium,Clear,Mobile App,"Client appointment, Document upload",Kotlin + Node.js
+C0164,Gym,"I want a desktop app for my gym with features like Trainer scheduling, Member login.",High,Clear,Desktop App,"Trainer scheduling, Member login",Electron + Node.js
+C0165,Freelancing Service,I need something for my freelancing service business. Can you help me?,High,Vague,Mobile App,"Project board, Chat system",Flutter + Firebase
+C0166,Medical Clinic,I need something for my medical clinic business. Can you help me?,Medium,Vague,Mobile App,"Prescription history, Patient records",React Native + Firebase
+C0167,Salon,I need something for my salon business. Can you help me?,Low,Vague,Mobile App,"Push notifications, Staff management",Flutter + Firebase
+C0168,Gym,I need something for my gym business. Can you help me?,Low,Vague,Mobile App,"Member login, Workout tracker",React Native + Firebase
+C0169,Event Management,I need something for my event management business. Can you help me?,High,Vague,Web App,"Event scheduling, Budget calculator",Laravel + Vue.js
+C0170,Salon,"I want a web app for my salon with features like Appointment booking, Staff management.",Medium,Clear,Web App,"Appointment booking, Staff management",Laravel + Vue.js
+C0171,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,High,Vague,Mobile App,"Document upload, Chat support",Flutter + Firebase
+C0172,Salon,I need something for my salon business. Can you help me?,Low,Vague,Desktop App,"Push notifications, Appointment booking",JavaFX + MySQL
+C0173,Gym,I need something for my gym business. Can you help me?,High,Vague,Web App,"Workout tracker, Trainer scheduling",Laravel + Vue.js
+C0174,School,I need something for my school business. Can you help me?,High,Vague,Mobile App,"Student records, Attendance system",Flutter + Firebase
+C0175,Salon,I need something for my salon business. Can you help me?,Medium,Vague,Mobile App,"Appointment booking, Staff management",React Native + Firebase
+C0176,Gym,I need something for my gym business. Can you help me?,Low,Vague,Web App,"Workout tracker, Member login",Django + React
+C0177,Medical Clinic,I need something for my medical clinic business. Can you help me?,Medium,Vague,Mobile App,"Appointment system, Prescription history",Flutter + Firebase
+C0178,Gym,I need something for my gym business. Can you help me?,Low,Vague,Desktop App,"Member login, Trainer scheduling",JavaFX + MySQL
+C0179,Medical Clinic,"I want a web app for my medical clinic with features like Patient records, Appointment system.",Medium,Clear,Web App,"Patient records, Appointment system",Django + React
+C0180,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Medium,Vague,Desktop App,"Document upload, Chat support",C# .NET + SQL Server
+C0181,Gym,"I want a desktop app for my gym with features like Workout tracker, Trainer scheduling.",Medium,Clear,Desktop App,"Workout tracker, Trainer scheduling",C# .NET + SQL Server
+C0182,Event Management,I need something for my event management business. Can you help me?,High,Vague,Desktop App,"Budget calculator, Client form",Electron + Node.js
+C0183,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Low,Vague,Mobile App,"Client appointment, Chat support",Flutter + Firebase
+C0184,Bookstore,I need something for my bookstore business. Can you help me?,Medium,Vague,Web App,"Online orders, Book suggestions",MERN Stack
+C0185,Gym,"I want a desktop app for my gym with features like Trainer scheduling, Member login.",Low,Clear,Desktop App,"Trainer scheduling, Member login",C# .NET + SQL Server
+C0186,Event Management,"I want a desktop app for my event management with features like Event scheduling, Client form.",Medium,Clear,Desktop App,"Event scheduling, Client form",Electron + Node.js
+C0187,Salon,"I want a desktop app for my salon with features like Push notifications, Staff management.",Low,Clear,Desktop App,"Push notifications, Staff management",C# .NET + SQL Server
+C0188,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Medium,Vague,Web App,"Document upload, Client appointment",MERN Stack
+C0189,E-commerce Store,I need something for my e-commerce store business. Can you help me?,High,Vague,Desktop App,"Payment gateway, Cart system",C# .NET + SQL Server
+C0190,Bookstore,"I want a desktop app for my bookstore with features like Online orders, Book suggestions.",High,Clear,Desktop App,"Online orders, Book suggestions",Electron + Node.js
+C0191,Medical Clinic,"I want a mobile app for my medical clinic with features like Patient records, Prescription history.",High,Clear,Mobile App,"Patient records, Prescription history",Kotlin + Node.js
+C0192,School,"I want a web app for my school with features like Student records, Attendance system.",High,Clear,Web App,"Student records, Attendance system",Django + React
+C0193,E-commerce Store,"I want a desktop app for my e-commerce store with features like Cart system, Product listing.",High,Clear,Desktop App,"Cart system, Product listing",Electron + Node.js
+C0194,Medical Clinic,I need something for my medical clinic business. Can you help me?,Medium,Vague,Mobile App,"Patient records, Prescription history",Kotlin + Node.js
+C0195,School,"I want a web app for my school with features like Result generation, Attendance system.",Medium,Clear,Web App,"Result generation, Attendance system",Laravel + Vue.js
+C0196,Bookstore,"I want a desktop app for my bookstore with features like Online orders, Book suggestions.",Low,Clear,Desktop App,"Online orders, Book suggestions",JavaFX + MySQL
+C0197,Gym,I need something for my gym business. Can you help me?,Medium,Vague,Desktop App,"Workout tracker, Member login",Electron + Node.js
+C0198,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,High,Vague,Desktop App,"Chat support, Client appointment",C# .NET + SQL Server
+C0199,Bookstore,"I want a web app for my bookstore with features like Book suggestions, Inventory tracking.",Medium,Clear,Web App,"Book suggestions, Inventory tracking",Laravel + Vue.js
+C0200,Event Management,I need something for my event management business. Can you help me?,Low,Vague,Desktop App,"Event scheduling, Client form",Electron + Node.js
+C0201,School,I need something for my school business. Can you help me?,High,Vague,Mobile App,"Result generation, Student records",Flutter + Firebase
+C0202,Gym,"I want a mobile app for my gym with features like Trainer scheduling, Member login.",Medium,Clear,Mobile App,"Trainer scheduling, Member login",Kotlin + Node.js
+C0203,Salon,"I want a web app for my salon with features like Push notifications, Staff management.",Low,Clear,Web App,"Push notifications, Staff management",MERN Stack
+C0204,Gym,I need something for my gym business. Can you help me?,High,Vague,Web App,"Member login, Trainer scheduling",Django + React
+C0205,Medical Clinic,"I want a desktop app for my medical clinic with features like Prescription history, Patient records.",High,Clear,Desktop App,"Prescription history, Patient records",JavaFX + MySQL
+C0206,Event Management,I need something for my event management business. Can you help me?,Low,Vague,Mobile App,"Budget calculator, Event scheduling",React Native + Firebase
+C0207,Medical Clinic,I need something for my medical clinic business. Can you help me?,Low,Vague,Mobile App,"Prescription history, Patient records",Kotlin + Node.js
+C0208,Event Management,I need something for my event management business. Can you help me?,Medium,Vague,Desktop App,"Client form, Budget calculator",Electron + Node.js
+C0209,School,"I want a mobile app for my school with features like Student records, Result generation.",Medium,Clear,Mobile App,"Student records, Result generation",Flutter + Firebase
+C0210,Bookstore,I need something for my bookstore business. Can you help me?,High,Vague,Mobile App,"Book suggestions, Inventory tracking",Flutter + Firebase
+C0211,School,"I want a web app for my school with features like Attendance system, Result generation.",High,Clear,Web App,"Attendance system, Result generation",Laravel + Vue.js
+C0212,Restaurant,"I want a web app for my restaurant with features like Menu ordering, Online payment.",Medium,Clear,Web App,"Menu ordering, Online payment",Django + React
+C0213,Salon,I need something for my salon business. Can you help me?,High,Vague,Web App,"Push notifications, Appointment booking",Laravel + Vue.js
+C0214,Salon,"I want a web app for my salon with features like Appointment booking, Staff management.",Medium,Clear,Web App,"Appointment booking, Staff management",MERN Stack
+C0215,Gym,I need something for my gym business. Can you help me?,Medium,Vague,Web App,"Trainer scheduling, Workout tracker",MERN Stack
+C0216,Salon,"I want a desktop app for my salon with features like Push notifications, Appointment booking.",Low,Clear,Desktop App,"Push notifications, Appointment booking",Electron + Node.js
+C0217,Consultancy Agency,"I want a web app for my consultancy agency with features like Document upload, Client appointment.",Medium,Clear,Web App,"Document upload, Client appointment",Django + React
+C0218,Event Management,I need something for my event management business. Can you help me?,Low,Vague,Web App,"Event scheduling, Budget calculator",Django + React
+C0219,Event Management,I need something for my event management business. Can you help me?,Medium,Vague,Desktop App,"Event scheduling, Budget calculator",JavaFX + MySQL
+C0220,School,I need something for my school business. Can you help me?,High,Vague,Web App,"Attendance system, Result generation",MERN Stack
+C0221,Consultancy Agency,"I want a web app for my consultancy agency with features like Client appointment, Document upload.",Medium,Clear,Web App,"Client appointment, Document upload",Laravel + Vue.js
+C0222,Bookstore,I need something for my bookstore business. Can you help me?,High,Vague,Mobile App,"Inventory tracking, Book suggestions",Kotlin + Node.js
+C0223,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Medium,Vague,Mobile App,"Document upload, Chat support",Flutter + Firebase
+C0224,Bookstore,I need something for my bookstore business. Can you help me?,High,Vague,Desktop App,"Inventory tracking, Book suggestions",Electron + Node.js
+C0225,Consultancy Agency,"I want a web app for my consultancy agency with features like Chat support, Document upload.",High,Clear,Web App,"Chat support, Document upload",MERN Stack
+C0226,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Low,Vague,Mobile App,"Chat support, Document upload",React Native + Firebase
+C0227,Bookstore,I need something for my bookstore business. Can you help me?,High,Vague,Web App,"Book suggestions, Inventory tracking",MERN Stack
+C0228,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Medium,Vague,Web App,"Cart system, Product listing",Django + React
+C0229,Bookstore,"I want a web app for my bookstore with features like Book suggestions, Inventory tracking.",Medium,Clear,Web App,"Book suggestions, Inventory tracking",Laravel + Vue.js
+C0230,Consultancy Agency,"I want a mobile app for my consultancy agency with features like Document upload, Client appointment.",High,Clear,Mobile App,"Document upload, Client appointment",Flutter + Firebase
+C0231,School,"I want a mobile app for my school with features like Result generation, Attendance system.",Medium,Clear,Mobile App,"Result generation, Attendance system",React Native + Firebase
+C0232,Medical Clinic,"I want a mobile app for my medical clinic with features like Appointment system, Prescription history.",High,Clear,Mobile App,"Appointment system, Prescription history",React Native + Firebase
+C0233,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,High,Vague,Mobile App,"Chat support, Document upload",Flutter + Firebase
+C0234,School,I need something for my school business. Can you help me?,High,Vague,Web App,"Student records, Attendance system",Laravel + Vue.js
+C0235,Freelancing Service,"I want a desktop app for my freelancing service with features like Chat system, Project board.",High,Clear,Desktop App,"Chat system, Project board",C# .NET + SQL Server
+C0236,Salon,"I want a desktop app for my salon with features like Staff management, Push notifications.",Medium,Clear,Desktop App,"Staff management, Push notifications",C# .NET + SQL Server
+C0237,Medical Clinic,I need something for my medical clinic business. Can you help me?,High,Vague,Desktop App,"Appointment system, Prescription history",JavaFX + MySQL
+C0238,Restaurant,"I want a mobile app for my restaurant with features like Table booking, Online payment.",High,Clear,Mobile App,"Table booking, Online payment",Flutter + Firebase
+C0239,School,I need something for my school business. Can you help me?,High,Vague,Desktop App,"Result generation, Student records",Electron + Node.js
+C0240,Event Management,"I want a web app for my event management with features like Client form, Budget calculator.",High,Clear,Web App,"Client form, Budget calculator",MERN Stack
+C0241,School,I need something for my school business. Can you help me?,High,Vague,Web App,"Result generation, Attendance system",Laravel + Vue.js
+C0242,Gym,"I want a mobile app for my gym with features like Member login, Trainer scheduling.",Low,Clear,Mobile App,"Member login, Trainer scheduling",React Native + Firebase
+C0243,Event Management,I need something for my event management business. Can you help me?,High,Vague,Mobile App,"Client form, Event scheduling",React Native + Firebase
+C0244,Event Management,"I want a mobile app for my event management with features like Client form, Event scheduling.",High,Clear,Mobile App,"Client form, Event scheduling",Flutter + Firebase
+C0245,School,I need something for my school business. Can you help me?,Low,Vague,Mobile App,"Result generation, Student records",Kotlin + Node.js
+C0246,School,"I want a desktop app for my school with features like Attendance system, Result generation.",High,Clear,Desktop App,"Attendance system, Result generation",C# .NET + SQL Server
+C0247,Salon,I need something for my salon business. Can you help me?,Low,Vague,Desktop App,"Push notifications, Staff management",Electron + Node.js
+C0248,Bookstore,I need something for my bookstore business. Can you help me?,High,Vague,Desktop App,"Book suggestions, Inventory tracking",C# .NET + SQL Server
+C0249,Medical Clinic,I need something for my medical clinic business. Can you help me?,High,Vague,Web App,"Appointment system, Prescription history",MERN Stack
+C0250,Event Management,I need something for my event management business. Can you help me?,Medium,Vague,Desktop App,"Client form, Event scheduling",C# .NET + SQL Server
+C0251,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Medium,Vague,Desktop App,"Product listing, Cart system",Electron + Node.js
+C0252,Salon,I need something for my salon business. Can you help me?,Low,Vague,Desktop App,"Staff management, Push notifications",JavaFX + MySQL
+C0253,Gym,I need something for my gym business. Can you help me?,Medium,Vague,Mobile App,"Workout tracker, Member login",Flutter + Firebase
+C0254,Medical Clinic,"I want a mobile app for my medical clinic with features like Appointment system, Prescription history.",High,Clear,Mobile App,"Appointment system, Prescription history",React Native + Firebase
+C0255,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Medium,Vague,Web App,"Document upload, Client appointment",Django + React
+C0256,Event Management,"I want a web app for my event management with features like Client form, Event scheduling.",High,Clear,Web App,"Client form, Event scheduling",MERN Stack
+C0257,Event Management,I need something for my event management business. Can you help me?,Medium,Vague,Mobile App,"Budget calculator, Client form",React Native + Firebase
+C0258,E-commerce Store,"I want a mobile app for my e-commerce store with features like Cart system, Payment gateway.",Low,Clear,Mobile App,"Cart system, Payment gateway",Kotlin + Node.js
+C0259,Salon,"I want a desktop app for my salon with features like Push notifications, Staff management.",Low,Clear,Desktop App,"Push notifications, Staff management",C# .NET + SQL Server
+C0260,Restaurant,"I want a mobile app for my restaurant with features like Table booking, Menu ordering.",High,Clear,Mobile App,"Table booking, Menu ordering",Flutter + Firebase
+C0261,Consultancy Agency,"I want a web app for my consultancy agency with features like Chat support, Document upload.",High,Clear,Web App,"Chat support, Document upload",Django + React
+C0262,Salon,I need something for my salon business. Can you help me?,Medium,Vague,Desktop App,"Staff management, Push notifications",Electron + Node.js
+C0263,Medical Clinic,I need something for my medical clinic business. Can you help me?,Medium,Vague,Desktop App,"Appointment system, Prescription history",JavaFX + MySQL
+C0264,Medical Clinic,I need something for my medical clinic business. Can you help me?,High,Vague,Mobile App,"Patient records, Appointment system",Kotlin + Node.js
+C0265,Restaurant,"I want a web app for my restaurant with features like Menu ordering, Online payment.",Low,Clear,Web App,"Menu ordering, Online payment",MERN Stack
+C0266,Salon,I need something for my salon business. Can you help me?,Medium,Vague,Mobile App,"Appointment booking, Staff management",React Native + Firebase
+C0267,Bookstore,"I want a mobile app for my bookstore with features like Book suggestions, Online orders.",Low,Clear,Mobile App,"Book suggestions, Online orders",React Native + Firebase
+C0268,Freelancing Service,I need something for my freelancing service business. Can you help me?,High,Vague,Desktop App,"Project board, Payment tracking",JavaFX + MySQL
+C0269,Freelancing Service,"I want a desktop app for my freelancing service with features like Chat system, Project board.",Low,Clear,Desktop App,"Chat system, Project board",JavaFX + MySQL
+C0270,Gym,"I want a desktop app for my gym with features like Trainer scheduling, Workout tracker.",High,Clear,Desktop App,"Trainer scheduling, Workout tracker",C# .NET + SQL Server
+C0271,Restaurant,I need something for my restaurant business. Can you help me?,Medium,Vague,Mobile App,"Menu ordering, Table booking",Flutter + Firebase
+C0272,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Low,Vague,Web App,"Chat support, Client appointment",Laravel + Vue.js
+C0273,Event Management,I need something for my event management business. Can you help me?,Medium,Vague,Mobile App,"Client form, Event scheduling",React Native + Firebase
+C0274,Bookstore,"I want a desktop app for my bookstore with features like Online orders, Inventory tracking.",High,Clear,Desktop App,"Online orders, Inventory tracking",Electron + Node.js
+C0275,Bookstore,"I want a web app for my bookstore with features like Book suggestions, Inventory tracking.",High,Clear,Web App,"Book suggestions, Inventory tracking",Django + React
+C0276,School,"I want a mobile app for my school with features like Student records, Result generation.",High,Clear,Mobile App,"Student records, Result generation",React Native + Firebase
+C0277,Medical Clinic,"I want a mobile app for my medical clinic with features like Prescription history, Appointment system.",High,Clear,Mobile App,"Prescription history, Appointment system",React Native + Firebase
+C0278,Bookstore,"I want a web app for my bookstore with features like Online orders, Inventory tracking.",Low,Clear,Web App,"Online orders, Inventory tracking",MERN Stack
+C0279,Consultancy Agency,"I want a mobile app for my consultancy agency with features like Client appointment, Document upload.",Medium,Clear,Mobile App,"Client appointment, Document upload",Flutter + Firebase
+C0280,Medical Clinic,I need something for my medical clinic business. Can you help me?,High,Vague,Web App,"Prescription history, Appointment system",Laravel + Vue.js
+C0281,E-commerce Store,"I want a mobile app for my e-commerce store with features like Product listing, Payment gateway.",Low,Clear,Mobile App,"Product listing, Payment gateway",Flutter + Firebase
+C0282,School,I need something for my school business. Can you help me?,High,Vague,Web App,"Student records, Attendance system",MERN Stack
+C0283,Bookstore,"I want a desktop app for my bookstore with features like Inventory tracking, Online orders.",Low,Clear,Desktop App,"Inventory tracking, Online orders",C# .NET + SQL Server
+C0284,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Low,Vague,Desktop App,"Cart system, Payment gateway",C# .NET + SQL Server
+C0285,Event Management,I need something for my event management business. Can you help me?,High,Vague,Web App,"Budget calculator, Event scheduling",MERN Stack
+C0286,Bookstore,I need something for my bookstore business. Can you help me?,High,Vague,Mobile App,"Inventory tracking, Online orders",Kotlin + Node.js
+C0287,Consultancy Agency,"I want a web app for my consultancy agency with features like Chat support, Document upload.",Low,Clear,Web App,"Chat support, Document upload",MERN Stack
+C0288,Salon,I need something for my salon business. Can you help me?,High,Vague,Desktop App,"Push notifications, Appointment booking",JavaFX + MySQL
+C0289,Bookstore,I need something for my bookstore business. Can you help me?,High,Vague,Mobile App,"Book suggestions, Inventory tracking",Kotlin + Node.js
+C0290,Freelancing Service,I need something for my freelancing service business. Can you help me?,High,Vague,Desktop App,"Project board, Payment tracking",JavaFX + MySQL
+C0291,Bookstore,"I want a mobile app for my bookstore with features like Inventory tracking, Online orders.",High,Clear,Mobile App,"Inventory tracking, Online orders",Kotlin + Node.js
+C0292,Bookstore,"I want a web app for my bookstore with features like Book suggestions, Online orders.",High,Clear,Web App,"Book suggestions, Online orders",Django + React
+C0293,Event Management,I need something for my event management business. Can you help me?,High,Vague,Mobile App,"Budget calculator, Event scheduling",React Native + Firebase
+C0294,Event Management,"I want a web app for my event management with features like Event scheduling, Budget calculator.",Low,Clear,Web App,"Event scheduling, Budget calculator",Laravel + Vue.js
+C0295,Gym,I need something for my gym business. Can you help me?,High,Vague,Mobile App,"Member login, Trainer scheduling",React Native + Firebase
+C0296,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Medium,Vague,Mobile App,"Document upload, Chat support",Flutter + Firebase
+C0297,Event Management,"I want a desktop app for my event management with features like Budget calculator, Event scheduling.",Low,Clear,Desktop App,"Budget calculator, Event scheduling",Electron + Node.js
+C0298,Bookstore,"I want a desktop app for my bookstore with features like Book suggestions, Inventory tracking.",High,Clear,Desktop App,"Book suggestions, Inventory tracking",Electron + Node.js
+C0299,Bookstore,I need something for my bookstore business. Can you help me?,Medium,Vague,Web App,"Inventory tracking, Book suggestions",Django + React
+C0300,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,High,Vague,Desktop App,"Chat support, Client appointment",C# .NET + SQL Server
+C0301,Salon,"I want a web app for my salon with features like Push notifications, Appointment booking.",Medium,Clear,Web App,"Push notifications, Appointment booking",Laravel + Vue.js
+C0302,Consultancy Agency,"I want a desktop app for my consultancy agency with features like Document upload, Chat support.",Low,Clear,Desktop App,"Document upload, Chat support",Electron + Node.js
+C0303,School,"I want a desktop app for my school with features like Student records, Attendance system.",Low,Clear,Desktop App,"Student records, Attendance system",C# .NET + SQL Server
+C0304,Gym,"I want a desktop app for my gym with features like Member login, Workout tracker.",High,Clear,Desktop App,"Member login, Workout tracker",C# .NET + SQL Server
+C0305,Event Management,I need something for my event management business. Can you help me?,Low,Vague,Web App,"Budget calculator, Client form",Django + React
+C0306,Salon,I need something for my salon business. Can you help me?,Low,Vague,Mobile App,"Appointment booking, Staff management",Kotlin + Node.js
+C0307,Salon,"I want a desktop app for my salon with features like Appointment booking, Staff management.",Low,Clear,Desktop App,"Appointment booking, Staff management",JavaFX + MySQL
+C0308,Salon,"I want a mobile app for my salon with features like Staff management, Appointment booking.",High,Clear,Mobile App,"Staff management, Appointment booking",Kotlin + Node.js
+C0309,Bookstore,"I want a desktop app for my bookstore with features like Online orders, Book suggestions.",Medium,Clear,Desktop App,"Online orders, Book suggestions",JavaFX + MySQL
+C0310,E-commerce Store,"I want a web app for my e-commerce store with features like Payment gateway, Cart system.",Medium,Clear,Web App,"Payment gateway, Cart system",Django + React
+C0311,Gym,I need something for my gym business. Can you help me?,Medium,Vague,Web App,"Trainer scheduling, Workout tracker",Laravel + Vue.js
+C0312,Gym,"I want a web app for my gym with features like Member login, Workout tracker.",High,Clear,Web App,"Member login, Workout tracker",Laravel + Vue.js
+C0313,E-commerce Store,I need something for my e-commerce store business. Can you help me?,High,Vague,Web App,"Product listing, Payment gateway",MERN Stack
+C0314,School,"I want a web app for my school with features like Result generation, Attendance system.",Low,Clear,Web App,"Result generation, Attendance system",MERN Stack
+C0315,Freelancing Service,"I want a web app for my freelancing service with features like Payment tracking, Project board.",Low,Clear,Web App,"Payment tracking, Project board",Django + React
+C0316,Medical Clinic,I need something for my medical clinic business. Can you help me?,Low,Vague,Mobile App,"Appointment system, Patient records",Kotlin + Node.js
+C0317,School,"I want a desktop app for my school with features like Student records, Result generation.",Low,Clear,Desktop App,"Student records, Result generation",C# .NET + SQL Server
+C0318,Salon,"I want a web app for my salon with features like Appointment booking, Staff management.",Low,Clear,Web App,"Appointment booking, Staff management",MERN Stack
+C0319,Restaurant,"I want a web app for my restaurant with features like Table booking, Menu ordering.",Low,Clear,Web App,"Table booking, Menu ordering",MERN Stack
+C0320,Medical Clinic,"I want a web app for my medical clinic with features like Prescription history, Patient records.",High,Clear,Web App,"Prescription history, Patient records",Laravel + Vue.js
+C0321,Bookstore,I need something for my bookstore business. Can you help me?,Medium,Vague,Web App,"Inventory tracking, Online orders",Laravel + Vue.js
+C0322,Medical Clinic,"I want a desktop app for my medical clinic with features like Prescription history, Patient records.",High,Clear,Desktop App,"Prescription history, Patient records",JavaFX + MySQL
+C0323,Medical Clinic,I need something for my medical clinic business. Can you help me?,Low,Vague,Mobile App,"Prescription history, Patient records",Flutter + Firebase
+C0324,Freelancing Service,I need something for my freelancing service business. Can you help me?,Low,Vague,Desktop App,"Payment tracking, Chat system",JavaFX + MySQL
+C0325,Event Management,I need something for my event management business. Can you help me?,High,Vague,Desktop App,"Event scheduling, Client form",JavaFX + MySQL
+C0326,Bookstore,"I want a desktop app for my bookstore with features like Book suggestions, Inventory tracking.",High,Clear,Desktop App,"Book suggestions, Inventory tracking",JavaFX + MySQL
+C0327,Salon,I need something for my salon business. Can you help me?,High,Vague,Web App,"Push notifications, Appointment booking",Laravel + Vue.js
+C0328,Bookstore,I need something for my bookstore business. Can you help me?,Medium,Vague,Mobile App,"Inventory tracking, Book suggestions",Kotlin + Node.js
+C0329,Bookstore,I need something for my bookstore business. Can you help me?,Medium,Vague,Desktop App,"Online orders, Book suggestions",JavaFX + MySQL
+C0330,Consultancy Agency,"I want a desktop app for my consultancy agency with features like Chat support, Client appointment.",Low,Clear,Desktop App,"Chat support, Client appointment",C# .NET + SQL Server
+C0331,Restaurant,I need something for my restaurant business. Can you help me?,High,Vague,Mobile App,"Table booking, Menu ordering",Kotlin + Node.js
+C0332,School,"I want a web app for my school with features like Student records, Result generation.",Medium,Clear,Web App,"Student records, Result generation",Laravel + Vue.js
+C0333,Salon,"I want a mobile app for my salon with features like Push notifications, Appointment booking.",High,Clear,Mobile App,"Push notifications, Appointment booking",React Native + Firebase
+C0334,School,"I want a mobile app for my school with features like Result generation, Student records.",Low,Clear,Mobile App,"Result generation, Student records",Flutter + Firebase
+C0335,Event Management,"I want a web app for my event management with features like Budget calculator, Client form.",Medium,Clear,Web App,"Budget calculator, Client form",Laravel + Vue.js
+C0336,Freelancing Service,I need something for my freelancing service business. Can you help me?,High,Vague,Desktop App,"Project board, Chat system",C# .NET + SQL Server
+C0337,Freelancing Service,I need something for my freelancing service business. Can you help me?,High,Vague,Mobile App,"Project board, Payment tracking",React Native + Firebase
+C0338,Bookstore,I need something for my bookstore business. Can you help me?,Medium,Vague,Mobile App,"Online orders, Inventory tracking",Kotlin + Node.js
+C0339,Medical Clinic,"I want a web app for my medical clinic with features like Patient records, Prescription history.",High,Clear,Web App,"Patient records, Prescription history",Laravel + Vue.js
+C0340,Freelancing Service,I need something for my freelancing service business. Can you help me?,High,Vague,Desktop App,"Project board, Payment tracking",JavaFX + MySQL
+C0341,School,"I want a desktop app for my school with features like Attendance system, Student records.",Medium,Clear,Desktop App,"Attendance system, Student records",Electron + Node.js
+C0342,Restaurant,"I want a mobile app for my restaurant with features like Table booking, Online payment.",Low,Clear,Mobile App,"Table booking, Online payment",React Native + Firebase
+C0343,Salon,"I want a desktop app for my salon with features like Staff management, Appointment booking.",High,Clear,Desktop App,"Staff management, Appointment booking",C# .NET + SQL Server
+C0344,School,"I want a mobile app for my school with features like Attendance system, Student records.",High,Clear,Mobile App,"Attendance system, Student records",React Native + Firebase
+C0345,Gym,"I want a desktop app for my gym with features like Workout tracker, Member login.",Low,Clear,Desktop App,"Workout tracker, Member login",Electron + Node.js
+C0346,Freelancing Service,I need something for my freelancing service business. Can you help me?,Medium,Vague,Desktop App,"Payment tracking, Project board",C# .NET + SQL Server
+C0347,Medical Clinic,"I want a desktop app for my medical clinic with features like Appointment system, Prescription history.",Low,Clear,Desktop App,"Appointment system, Prescription history",Electron + Node.js
+C0348,Event Management,"I want a mobile app for my event management with features like Event scheduling, Budget calculator.",High,Clear,Mobile App,"Event scheduling, Budget calculator",React Native + Firebase
+C0349,Salon,"I want a desktop app for my salon with features like Staff management, Appointment booking.",Low,Clear,Desktop App,"Staff management, Appointment booking",Electron + Node.js
+C0350,Event Management,I need something for my event management business. Can you help me?,Low,Vague,Mobile App,"Client form, Event scheduling",React Native + Firebase
+C0351,Bookstore,"I want a desktop app for my bookstore with features like Online orders, Book suggestions.",Low,Clear,Desktop App,"Online orders, Book suggestions",JavaFX + MySQL
+C0352,Consultancy Agency,"I want a web app for my consultancy agency with features like Document upload, Client appointment.",Low,Clear,Web App,"Document upload, Client appointment",Laravel + Vue.js
+C0353,Restaurant,I need something for my restaurant business. Can you help me?,Medium,Vague,Mobile App,"Table booking, Menu ordering",Kotlin + Node.js
+C0354,Event Management,"I want a desktop app for my event management with features like Budget calculator, Event scheduling.",High,Clear,Desktop App,"Budget calculator, Event scheduling",Electron + Node.js
+C0355,Freelancing Service,"I want a desktop app for my freelancing service with features like Payment tracking, Project board.",High,Clear,Desktop App,"Payment tracking, Project board",C# .NET + SQL Server
+C0356,Salon,"I want a web app for my salon with features like Push notifications, Staff management.",Medium,Clear,Web App,"Push notifications, Staff management",Laravel + Vue.js
+C0357,Event Management,"I want a mobile app for my event management with features like Budget calculator, Event scheduling.",Medium,Clear,Mobile App,"Budget calculator, Event scheduling",React Native + Firebase
+C0358,Restaurant,"I want a mobile app for my restaurant with features like Online payment, Table booking.",Low,Clear,Mobile App,"Online payment, Table booking",Flutter + Firebase
+C0359,Restaurant,"I want a web app for my restaurant with features like Online payment, Menu ordering.",Low,Clear,Web App,"Online payment, Menu ordering",Django + React
+C0360,Salon,I need something for my salon business. Can you help me?,Medium,Vague,Web App,"Appointment booking, Push notifications",Django + React
+C0361,School,"I want a mobile app for my school with features like Student records, Result generation.",Medium,Clear,Mobile App,"Student records, Result generation",React Native + Firebase
+C0362,Restaurant,I need something for my restaurant business. Can you help me?,Low,Vague,Web App,"Menu ordering, Table booking",MERN Stack
+C0363,E-commerce Store,I need something for my e-commerce store business. Can you help me?,High,Vague,Web App,"Payment gateway, Cart system",MERN Stack
+C0364,Gym,"I want a web app for my gym with features like Member login, Trainer scheduling.",Medium,Clear,Web App,"Member login, Trainer scheduling",MERN Stack
+C0365,Bookstore,"I want a mobile app for my bookstore with features like Book suggestions, Online orders.",Medium,Clear,Mobile App,"Book suggestions, Online orders",Kotlin + Node.js
+C0366,Salon,I need something for my salon business. Can you help me?,High,Vague,Desktop App,"Push notifications, Staff management",JavaFX + MySQL
+C0367,Bookstore,"I want a mobile app for my bookstore with features like Book suggestions, Online orders.",High,Clear,Mobile App,"Book suggestions, Online orders",Kotlin + Node.js
+C0368,School,"I want a mobile app for my school with features like Student records, Result generation.",Medium,Clear,Mobile App,"Student records, Result generation",Kotlin + Node.js
+C0369,Salon,"I want a mobile app for my salon with features like Push notifications, Staff management.",High,Clear,Mobile App,"Push notifications, Staff management",Kotlin + Node.js
+C0370,Restaurant,"I want a mobile app for my restaurant with features like Table booking, Online payment.",Medium,Clear,Mobile App,"Table booking, Online payment",React Native + Firebase
+C0371,Restaurant,I need something for my restaurant business. Can you help me?,Medium,Vague,Web App,"Menu ordering, Online payment",Laravel + Vue.js
+C0372,Salon,"I want a desktop app for my salon with features like Push notifications, Staff management.",Medium,Clear,Desktop App,"Push notifications, Staff management",Electron + Node.js
+C0373,Restaurant,"I want a desktop app for my restaurant with features like Table booking, Menu ordering.",Medium,Clear,Desktop App,"Table booking, Menu ordering",C# .NET + SQL Server
+C0374,Bookstore,"I want a web app for my bookstore with features like Online orders, Inventory tracking.",Medium,Clear,Web App,"Online orders, Inventory tracking",MERN Stack
+C0375,Restaurant,I need something for my restaurant business. Can you help me?,Medium,Vague,Mobile App,"Menu ordering, Table booking",React Native + Firebase
+C0376,Gym,"I want a mobile app for my gym with features like Member login, Trainer scheduling.",Low,Clear,Mobile App,"Member login, Trainer scheduling",Kotlin + Node.js
+C0377,Medical Clinic,I need something for my medical clinic business. Can you help me?,Low,Vague,Mobile App,"Appointment system, Prescription history",Flutter + Firebase
+C0378,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Medium,Vague,Mobile App,"Product listing, Payment gateway",Kotlin + Node.js
+C0379,Salon,"I want a mobile app for my salon with features like Staff management, Push notifications.",High,Clear,Mobile App,"Staff management, Push notifications",Flutter + Firebase
+C0380,E-commerce Store,"I want a desktop app for my e-commerce store with features like Cart system, Payment gateway.",Low,Clear,Desktop App,"Cart system, Payment gateway",C# .NET + SQL Server
+C0381,Gym,"I want a desktop app for my gym with features like Member login, Trainer scheduling.",Medium,Clear,Desktop App,"Member login, Trainer scheduling",JavaFX + MySQL
+C0382,Consultancy Agency,"I want a desktop app for my consultancy agency with features like Client appointment, Document upload.",High,Clear,Desktop App,"Client appointment, Document upload",C# .NET + SQL Server
+C0383,Event Management,I need something for my event management business. Can you help me?,Low,Vague,Desktop App,"Client form, Event scheduling",C# .NET + SQL Server
+C0384,Bookstore,I need something for my bookstore business. Can you help me?,Low,Vague,Mobile App,"Inventory tracking, Book suggestions",Flutter + Firebase
+C0385,Freelancing Service,"I want a mobile app for my freelancing service with features like Payment tracking, Project board.",Medium,Clear,Mobile App,"Payment tracking, Project board",React Native + Firebase
+C0386,Consultancy Agency,"I want a web app for my consultancy agency with features like Document upload, Chat support.",High,Clear,Web App,"Document upload, Chat support",MERN Stack
+C0387,Bookstore,I need something for my bookstore business. Can you help me?,Medium,Vague,Mobile App,"Online orders, Book suggestions",React Native + Firebase
+C0388,E-commerce Store,"I want a desktop app for my e-commerce store with features like Payment gateway, Product listing.",Medium,Clear,Desktop App,"Payment gateway, Product listing",C# .NET + SQL Server
+C0389,Bookstore,I need something for my bookstore business. Can you help me?,Low,Vague,Desktop App,"Book suggestions, Inventory tracking",JavaFX + MySQL
+C0390,Restaurant,"I want a desktop app for my restaurant with features like Menu ordering, Table booking.",Medium,Clear,Desktop App,"Menu ordering, Table booking",JavaFX + MySQL
+C0391,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Low,Vague,Web App,"Client appointment, Chat support",Django + React
+C0392,Event Management,"I want a desktop app for my event management with features like Client form, Event scheduling.",Low,Clear,Desktop App,"Client form, Event scheduling",Electron + Node.js
+C0393,Bookstore,"I want a web app for my bookstore with features like Inventory tracking, Book suggestions.",Low,Clear,Web App,"Inventory tracking, Book suggestions",Django + React
+C0394,Medical Clinic,I need something for my medical clinic business. Can you help me?,Low,Vague,Desktop App,"Patient records, Prescription history",Electron + Node.js
+C0395,Consultancy Agency,"I want a mobile app for my consultancy agency with features like Document upload, Chat support.",Medium,Clear,Mobile App,"Document upload, Chat support",React Native + Firebase
+C0396,School,I need something for my school business. Can you help me?,Low,Vague,Web App,"Student records, Attendance system",Laravel + Vue.js
+C0397,Bookstore,I need something for my bookstore business. Can you help me?,Medium,Vague,Web App,"Book suggestions, Inventory tracking",Laravel + Vue.js
+C0398,Gym,I need something for my gym business. Can you help me?,Low,Vague,Mobile App,"Member login, Trainer scheduling",React Native + Firebase
+C0399,Medical Clinic,I need something for my medical clinic business. Can you help me?,Low,Vague,Desktop App,"Patient records, Prescription history",C# .NET + SQL Server
+C0400,Gym,"I want a mobile app for my gym with features like Member login, Workout tracker.",Low,Clear,Mobile App,"Member login, Workout tracker",Flutter + Firebase
+C0401,Event Management,I need something for my event management business. Can you help me?,Low,Vague,Web App,"Client form, Event scheduling",Django + React
+C0402,E-commerce Store,"I want a desktop app for my e-commerce store with features like Cart system, Product listing.",Low,Clear,Desktop App,"Cart system, Product listing",C# .NET + SQL Server
+C0403,Event Management,I need something for my event management business. Can you help me?,Low,Vague,Web App,"Budget calculator, Event scheduling",MERN Stack
+C0404,Medical Clinic,I need something for my medical clinic business. Can you help me?,High,Vague,Desktop App,"Prescription history, Appointment system",JavaFX + MySQL
+C0405,Restaurant,I need something for my restaurant business. Can you help me?,High,Vague,Mobile App,"Online payment, Menu ordering",Kotlin + Node.js
+C0406,Event Management,"I want a web app for my event management with features like Event scheduling, Budget calculator.",Low,Clear,Web App,"Event scheduling, Budget calculator",Django + React
+C0407,Restaurant,I need something for my restaurant business. Can you help me?,Medium,Vague,Web App,"Online payment, Menu ordering",MERN Stack
+C0408,E-commerce Store,I need something for my e-commerce store business. Can you help me?,High,Vague,Mobile App,"Product listing, Payment gateway",Kotlin + Node.js
+C0409,Freelancing Service,"I want a web app for my freelancing service with features like Payment tracking, Project board.",Low,Clear,Web App,"Payment tracking, Project board",Django + React
+C0410,Medical Clinic,"I want a mobile app for my medical clinic with features like Appointment system, Patient records.",Low,Clear,Mobile App,"Appointment system, Patient records",Flutter + Firebase
+C0411,Freelancing Service,"I want a mobile app for my freelancing service with features like Chat system, Project board.",Medium,Clear,Mobile App,"Chat system, Project board",Flutter + Firebase
+C0412,Gym,I need something for my gym business. Can you help me?,Medium,Vague,Mobile App,"Trainer scheduling, Member login",Flutter + Firebase
+C0413,E-commerce Store,"I want a web app for my e-commerce store with features like Product listing, Cart system.",Medium,Clear,Web App,"Product listing, Cart system",MERN Stack
+C0414,Medical Clinic,I need something for my medical clinic business. Can you help me?,Low,Vague,Mobile App,"Appointment system, Prescription history",React Native + Firebase
+C0415,Event Management,"I want a desktop app for my event management with features like Client form, Event scheduling.",Medium,Clear,Desktop App,"Client form, Event scheduling",Electron + Node.js
+C0416,Medical Clinic,I need something for my medical clinic business. Can you help me?,High,Vague,Mobile App,"Prescription history, Appointment system",Flutter + Firebase
+C0417,Salon,I need something for my salon business. Can you help me?,Low,Vague,Mobile App,"Appointment booking, Push notifications",Flutter + Firebase
+C0418,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Low,Vague,Mobile App,"Product listing, Cart system",Flutter + Firebase
+C0419,Freelancing Service,I need something for my freelancing service business. Can you help me?,High,Vague,Web App,"Payment tracking, Chat system",Laravel + Vue.js
+C0420,Freelancing Service,"I want a desktop app for my freelancing service with features like Project board, Payment tracking.",Medium,Clear,Desktop App,"Project board, Payment tracking",Electron + Node.js
+C0421,Freelancing Service,I need something for my freelancing service business. Can you help me?,Low,Vague,Desktop App,"Chat system, Project board",JavaFX + MySQL
+C0422,Restaurant,"I want a desktop app for my restaurant with features like Online payment, Table booking.",Low,Clear,Desktop App,"Online payment, Table booking",Electron + Node.js
+C0423,Bookstore,"I want a mobile app for my bookstore with features like Book suggestions, Online orders.",Medium,Clear,Mobile App,"Book suggestions, Online orders",React Native + Firebase
+C0424,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Medium,Vague,Web App,"Product listing, Cart system",Laravel + Vue.js
+C0425,Salon,"I want a web app for my salon with features like Appointment booking, Push notifications.",Medium,Clear,Web App,"Appointment booking, Push notifications",Laravel + Vue.js
+C0426,Freelancing Service,I need something for my freelancing service business. Can you help me?,Low,Vague,Desktop App,"Project board, Chat system",JavaFX + MySQL
+C0427,Restaurant,"I want a mobile app for my restaurant with features like Online payment, Menu ordering.",Medium,Clear,Mobile App,"Online payment, Menu ordering",React Native + Firebase
+C0428,Restaurant,I need something for my restaurant business. Can you help me?,High,Vague,Desktop App,"Online payment, Menu ordering",JavaFX + MySQL
+C0429,Salon,"I want a mobile app for my salon with features like Appointment booking, Staff management.",Low,Clear,Mobile App,"Appointment booking, Staff management",Flutter + Firebase
+C0430,Bookstore,I need something for my bookstore business. Can you help me?,High,Vague,Web App,"Inventory tracking, Book suggestions",Django + React
+C0431,Consultancy Agency,"I want a desktop app for my consultancy agency with features like Client appointment, Document upload.",High,Clear,Desktop App,"Client appointment, Document upload",JavaFX + MySQL
+C0432,Gym,I need something for my gym business. Can you help me?,Medium,Vague,Desktop App,"Trainer scheduling, Workout tracker",C# .NET + SQL Server
+C0433,Bookstore,I need something for my bookstore business. Can you help me?,High,Vague,Mobile App,"Inventory tracking, Book suggestions",Kotlin + Node.js
+C0434,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Low,Vague,Mobile App,"Payment gateway, Product listing",Kotlin + Node.js
+C0435,Restaurant,I need something for my restaurant business. Can you help me?,Low,Vague,Mobile App,"Online payment, Table booking",Flutter + Firebase
+C0436,Gym,I need something for my gym business. Can you help me?,High,Vague,Mobile App,"Member login, Workout tracker",Kotlin + Node.js
+C0437,Salon,"I want a desktop app for my salon with features like Staff management, Push notifications.",Low,Clear,Desktop App,"Staff management, Push notifications",Electron + Node.js
+C0438,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Medium,Vague,Desktop App,"Document upload, Client appointment",Electron + Node.js
+C0439,Consultancy Agency,"I want a mobile app for my consultancy agency with features like Chat support, Document upload.",High,Clear,Mobile App,"Chat support, Document upload",React Native + Firebase
+C0440,Event Management,"I want a web app for my event management with features like Client form, Event scheduling.",Low,Clear,Web App,"Client form, Event scheduling",MERN Stack
+C0441,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,High,Vague,Web App,"Document upload, Chat support",Laravel + Vue.js
+C0442,Freelancing Service,"I want a web app for my freelancing service with features like Payment tracking, Project board.",High,Clear,Web App,"Payment tracking, Project board",Laravel + Vue.js
+C0443,Salon,I need something for my salon business. Can you help me?,High,Vague,Mobile App,"Push notifications, Appointment booking",Kotlin + Node.js
+C0444,Consultancy Agency,"I want a mobile app for my consultancy agency with features like Client appointment, Chat support.",Low,Clear,Mobile App,"Client appointment, Chat support",Flutter + Firebase
+C0445,Restaurant,"I want a desktop app for my restaurant with features like Table booking, Menu ordering.",High,Clear,Desktop App,"Table booking, Menu ordering",C# .NET + SQL Server
+C0446,Restaurant,"I want a desktop app for my restaurant with features like Menu ordering, Online payment.",High,Clear,Desktop App,"Menu ordering, Online payment",Electron + Node.js
+C0447,Bookstore,I need something for my bookstore business. Can you help me?,Low,Vague,Web App,"Book suggestions, Online orders",Django + React
+C0448,Restaurant,"I want a mobile app for my restaurant with features like Table booking, Menu ordering.",High,Clear,Mobile App,"Table booking, Menu ordering",Flutter + Firebase
+C0449,Freelancing Service,"I want a desktop app for my freelancing service with features like Chat system, Payment tracking.",High,Clear,Desktop App,"Chat system, Payment tracking",C# .NET + SQL Server
+C0450,Medical Clinic,I need something for my medical clinic business. Can you help me?,Medium,Vague,Desktop App,"Patient records, Appointment system",JavaFX + MySQL
+C0451,Bookstore,I need something for my bookstore business. Can you help me?,Medium,Vague,Mobile App,"Inventory tracking, Book suggestions",Flutter + Firebase
+C0452,Freelancing Service,"I want a web app for my freelancing service with features like Payment tracking, Project board.",High,Clear,Web App,"Payment tracking, Project board",MERN Stack
+C0453,Freelancing Service,I need something for my freelancing service business. Can you help me?,High,Vague,Web App,"Chat system, Project board",Django + React
+C0454,Medical Clinic,I need something for my medical clinic business. Can you help me?,High,Vague,Web App,"Prescription history, Appointment system",Laravel + Vue.js
+C0455,Medical Clinic,I need something for my medical clinic business. Can you help me?,Medium,Vague,Desktop App,"Appointment system, Prescription history",JavaFX + MySQL
+C0456,Bookstore,I need something for my bookstore business. Can you help me?,Low,Vague,Mobile App,"Online orders, Inventory tracking",Flutter + Firebase
+C0457,Consultancy Agency,"I want a mobile app for my consultancy agency with features like Chat support, Document upload.",Low,Clear,Mobile App,"Chat support, Document upload",React Native + Firebase
+C0458,E-commerce Store,I need something for my e-commerce store business. Can you help me?,High,Vague,Web App,"Cart system, Payment gateway",Django + React
+C0459,School,I need something for my school business. Can you help me?,Medium,Vague,Mobile App,"Attendance system, Student records",Flutter + Firebase
+C0460,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Low,Vague,Mobile App,"Document upload, Client appointment",Kotlin + Node.js
+C0461,Salon,"I want a web app for my salon with features like Push notifications, Appointment booking.",Medium,Clear,Web App,"Push notifications, Appointment booking",MERN Stack
+C0462,Consultancy Agency,"I want a mobile app for my consultancy agency with features like Document upload, Client appointment.",Medium,Clear,Mobile App,"Document upload, Client appointment",React Native + Firebase
+C0463,Bookstore,"I want a mobile app for my bookstore with features like Book suggestions, Online orders.",Medium,Clear,Mobile App,"Book suggestions, Online orders",Flutter + Firebase
+C0464,Restaurant,I need something for my restaurant business. Can you help me?,Medium,Vague,Mobile App,"Online payment, Menu ordering",Flutter + Firebase
+C0465,Salon,"I want a web app for my salon with features like Push notifications, Appointment booking.",Medium,Clear,Web App,"Push notifications, Appointment booking",Laravel + Vue.js
+C0466,Restaurant,"I want a web app for my restaurant with features like Online payment, Menu ordering.",High,Clear,Web App,"Online payment, Menu ordering",Laravel + Vue.js
+C0467,Bookstore,"I want a web app for my bookstore with features like Online orders, Inventory tracking.",High,Clear,Web App,"Online orders, Inventory tracking",Django + React
+C0468,Gym,I need something for my gym business. Can you help me?,High,Vague,Mobile App,"Trainer scheduling, Member login",React Native + Firebase
+C0469,Medical Clinic,I need something for my medical clinic business. Can you help me?,Medium,Vague,Mobile App,"Appointment system, Patient records",Flutter + Firebase
+C0470,Restaurant,I need something for my restaurant business. Can you help me?,High,Vague,Mobile App,"Table booking, Online payment",Flutter + Firebase
+C0471,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Low,Vague,Mobile App,"Product listing, Payment gateway",React Native + Firebase
+C0472,E-commerce Store,"I want a mobile app for my e-commerce store with features like Cart system, Product listing.",Low,Clear,Mobile App,"Cart system, Product listing",Kotlin + Node.js
+C0473,School,I need something for my school business. Can you help me?,High,Vague,Mobile App,"Attendance system, Result generation",Flutter + Firebase
+C0474,E-commerce Store,"I want a desktop app for my e-commerce store with features like Payment gateway, Product listing.",Low,Clear,Desktop App,"Payment gateway, Product listing",Electron + Node.js
+C0475,Bookstore,I need something for my bookstore business. Can you help me?,High,Vague,Mobile App,"Inventory tracking, Book suggestions",Kotlin + Node.js
+C0476,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Medium,Vague,Mobile App,"Document upload, Chat support",Kotlin + Node.js
+C0477,Gym,"I want a mobile app for my gym with features like Workout tracker, Trainer scheduling.",Low,Clear,Mobile App,"Workout tracker, Trainer scheduling",Kotlin + Node.js
+C0478,Event Management,I need something for my event management business. Can you help me?,High,Vague,Desktop App,"Budget calculator, Event scheduling",JavaFX + MySQL
+C0479,Bookstore,I need something for my bookstore business. Can you help me?,Medium,Vague,Desktop App,"Inventory tracking, Online orders",C# .NET + SQL Server
+C0480,School,I need something for my school business. Can you help me?,Low,Vague,Web App,"Result generation, Student records",Django + React
+C0481,Freelancing Service,"I want a desktop app for my freelancing service with features like Payment tracking, Project board.",High,Clear,Desktop App,"Payment tracking, Project board",Electron + Node.js
+C0482,Medical Clinic,I need something for my medical clinic business. Can you help me?,Medium,Vague,Web App,"Prescription history, Appointment system",MERN Stack
+C0483,Salon,I need something for my salon business. Can you help me?,Low,Vague,Desktop App,"Appointment booking, Push notifications",Electron + Node.js
+C0484,E-commerce Store,"I want a mobile app for my e-commerce store with features like Product listing, Payment gateway.",Medium,Clear,Mobile App,"Product listing, Payment gateway",Kotlin + Node.js
+C0485,Event Management,"I want a mobile app for my event management with features like Budget calculator, Event scheduling.",Medium,Clear,Mobile App,"Budget calculator, Event scheduling",React Native + Firebase
+C0486,Gym,"I want a mobile app for my gym with features like Workout tracker, Trainer scheduling.",Low,Clear,Mobile App,"Workout tracker, Trainer scheduling",Kotlin + Node.js
+C0487,Freelancing Service,I need something for my freelancing service business. Can you help me?,Low,Vague,Web App,"Payment tracking, Project board",Laravel + Vue.js
+C0488,Salon,"I want a mobile app for my salon with features like Appointment booking, Staff management.",Low,Clear,Mobile App,"Appointment booking, Staff management",Flutter + Firebase
+C0489,Restaurant,I need something for my restaurant business. Can you help me?,High,Vague,Mobile App,"Table booking, Menu ordering",Kotlin + Node.js
+C0490,Bookstore,"I want a web app for my bookstore with features like Book suggestions, Online orders.",High,Clear,Web App,"Book suggestions, Online orders",Django + React
+C0491,Medical Clinic,I need something for my medical clinic business. Can you help me?,High,Vague,Mobile App,"Patient records, Prescription history",Kotlin + Node.js
+C0492,Freelancing Service,I need something for my freelancing service business. Can you help me?,High,Vague,Mobile App,"Payment tracking, Project board",Flutter + Firebase
+C0493,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Medium,Vague,Desktop App,"Document upload, Chat support",C# .NET + SQL Server
+C0494,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Low,Vague,Mobile App,"Cart system, Product listing",Flutter + Firebase
+C0495,Salon,"I want a desktop app for my salon with features like Staff management, Appointment booking.",High,Clear,Desktop App,"Staff management, Appointment booking",Electron + Node.js
+C0496,Medical Clinic,I need something for my medical clinic business. Can you help me?,High,Vague,Web App,"Prescription history, Patient records",Django + React
+C0497,Medical Clinic,I need something for my medical clinic business. Can you help me?,Medium,Vague,Web App,"Prescription history, Appointment system",Laravel + Vue.js
+C0498,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Medium,Vague,Mobile App,"Chat support, Document upload",Kotlin + Node.js
+C0499,Salon,"I want a web app for my salon with features like Push notifications, Appointment booking.",Low,Clear,Web App,"Push notifications, Appointment booking",Laravel + Vue.js
+C0500,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Medium,Vague,Mobile App,"Product listing, Cart system",Kotlin + Node.js
+C0501,Freelancing Service,"I want a web app for my freelancing service with features like Payment tracking, Project board.",Low,Clear,Web App,"Payment tracking, Project board",Django + React
+C0502,Salon,I need something for my salon business. Can you help me?,Low,Vague,Mobile App,"Staff management, Appointment booking",Flutter + Firebase
+C0503,School,"I want a web app for my school with features like Result generation, Student records.",High,Clear,Web App,"Result generation, Student records",MERN Stack
+C0504,Gym,I need something for my gym business. Can you help me?,Low,Vague,Mobile App,"Member login, Trainer scheduling",React Native + Firebase
+C0505,Event Management,I need something for my event management business. Can you help me?,Medium,Vague,Mobile App,"Event scheduling, Client form",Flutter + Firebase
+C0506,Medical Clinic,I need something for my medical clinic business. Can you help me?,Medium,Vague,Desktop App,"Patient records, Appointment system",Electron + Node.js
+C0507,Restaurant,"I want a desktop app for my restaurant with features like Table booking, Online payment.",High,Clear,Desktop App,"Table booking, Online payment",JavaFX + MySQL
+C0508,Gym,I need something for my gym business. Can you help me?,High,Vague,Desktop App,"Workout tracker, Trainer scheduling",JavaFX + MySQL
+C0509,School,I need something for my school business. Can you help me?,Low,Vague,Web App,"Result generation, Student records",Laravel + Vue.js
+C0510,Salon,I need something for my salon business. Can you help me?,Low,Vague,Desktop App,"Push notifications, Staff management",Electron + Node.js
+C0511,Restaurant,I need something for my restaurant business. Can you help me?,Medium,Vague,Web App,"Table booking, Menu ordering",MERN Stack
+C0512,E-commerce Store,"I want a mobile app for my e-commerce store with features like Payment gateway, Product listing.",Low,Clear,Mobile App,"Payment gateway, Product listing",React Native + Firebase
+C0513,Event Management,"I want a desktop app for my event management with features like Budget calculator, Client form.",High,Clear,Desktop App,"Budget calculator, Client form",JavaFX + MySQL
+C0514,Salon,"I want a web app for my salon with features like Appointment booking, Staff management.",Low,Clear,Web App,"Appointment booking, Staff management",MERN Stack
+C0515,Salon,"I want a mobile app for my salon with features like Staff management, Appointment booking.",Low,Clear,Mobile App,"Staff management, Appointment booking",Flutter + Firebase
+C0516,Medical Clinic,"I want a web app for my medical clinic with features like Prescription history, Patient records.",Medium,Clear,Web App,"Prescription history, Patient records",MERN Stack
+C0517,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Low,Vague,Mobile App,"Chat support, Client appointment",Kotlin + Node.js
+C0518,Event Management,I need something for my event management business. Can you help me?,Low,Vague,Desktop App,"Client form, Budget calculator",C# .NET + SQL Server
+C0519,Freelancing Service,"I want a desktop app for my freelancing service with features like Payment tracking, Chat system.",Medium,Clear,Desktop App,"Payment tracking, Chat system",C# .NET + SQL Server
+C0520,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,High,Vague,Web App,"Document upload, Chat support",MERN Stack
+C0521,E-commerce Store,I need something for my e-commerce store business. Can you help me?,High,Vague,Mobile App,"Cart system, Payment gateway",React Native + Firebase
+C0522,Bookstore,"I want a desktop app for my bookstore with features like Book suggestions, Inventory tracking.",High,Clear,Desktop App,"Book suggestions, Inventory tracking",Electron + Node.js
+C0523,Bookstore,"I want a mobile app for my bookstore with features like Inventory tracking, Online orders.",Low,Clear,Mobile App,"Inventory tracking, Online orders",Flutter + Firebase
+C0524,Medical Clinic,I need something for my medical clinic business. Can you help me?,Low,Vague,Mobile App,"Patient records, Appointment system",Flutter + Firebase
+C0525,Medical Clinic,"I want a web app for my medical clinic with features like Patient records, Prescription history.",Medium,Clear,Web App,"Patient records, Prescription history",Laravel + Vue.js
+C0526,Event Management,"I want a mobile app for my event management with features like Budget calculator, Client form.",Medium,Clear,Mobile App,"Budget calculator, Client form",Kotlin + Node.js
+C0527,Gym,I need something for my gym business. Can you help me?,Low,Vague,Desktop App,"Workout tracker, Member login",C# .NET + SQL Server
+C0528,Restaurant,"I want a web app for my restaurant with features like Online payment, Table booking.",Low,Clear,Web App,"Online payment, Table booking",MERN Stack
+C0529,Salon,I need something for my salon business. Can you help me?,Low,Vague,Web App,"Push notifications, Appointment booking",Django + React
+C0530,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Medium,Vague,Web App,"Chat support, Document upload",Laravel + Vue.js
+C0531,Restaurant,I need something for my restaurant business. Can you help me?,Medium,Vague,Web App,"Table booking, Menu ordering",MERN Stack
+C0532,Freelancing Service,"I want a mobile app for my freelancing service with features like Payment tracking, Chat system.",Low,Clear,Mobile App,"Payment tracking, Chat system",Flutter + Firebase
+C0533,Restaurant,"I want a desktop app for my restaurant with features like Menu ordering, Online payment.",High,Clear,Desktop App,"Menu ordering, Online payment",JavaFX + MySQL
+C0534,Restaurant,"I want a web app for my restaurant with features like Menu ordering, Online payment.",High,Clear,Web App,"Menu ordering, Online payment",Django + React
+C0535,School,"I want a desktop app for my school with features like Student records, Attendance system.",Low,Clear,Desktop App,"Student records, Attendance system",Electron + Node.js
+C0536,Salon,I need something for my salon business. Can you help me?,Medium,Vague,Desktop App,"Push notifications, Staff management",Electron + Node.js
+C0537,Event Management,"I want a desktop app for my event management with features like Budget calculator, Event scheduling.",Low,Clear,Desktop App,"Budget calculator, Event scheduling",C# .NET + SQL Server
+C0538,Medical Clinic,I need something for my medical clinic business. Can you help me?,High,Vague,Desktop App,"Patient records, Prescription history",Electron + Node.js
+C0539,Salon,I need something for my salon business. Can you help me?,Medium,Vague,Mobile App,"Appointment booking, Staff management",React Native + Firebase
+C0540,Restaurant,I need something for my restaurant business. Can you help me?,Low,Vague,Desktop App,"Online payment, Menu ordering",Electron + Node.js
+C0541,School,I need something for my school business. Can you help me?,High,Vague,Web App,"Result generation, Student records",Laravel + Vue.js
+C0542,Restaurant,"I want a mobile app for my restaurant with features like Online payment, Table booking.",Medium,Clear,Mobile App,"Online payment, Table booking",React Native + Firebase
+C0543,E-commerce Store,"I want a web app for my e-commerce store with features like Payment gateway, Product listing.",Medium,Clear,Web App,"Payment gateway, Product listing",MERN Stack
+C0544,Salon,"I want a web app for my salon with features like Push notifications, Appointment booking.",High,Clear,Web App,"Push notifications, Appointment booking",Django + React
+C0545,Gym,I need something for my gym business. Can you help me?,Low,Vague,Mobile App,"Workout tracker, Trainer scheduling",Kotlin + Node.js
+C0546,Freelancing Service,I need something for my freelancing service business. Can you help me?,High,Vague,Mobile App,"Project board, Payment tracking",React Native + Firebase
+C0547,Freelancing Service,I need something for my freelancing service business. Can you help me?,Low,Vague,Web App,"Chat system, Project board",Laravel + Vue.js
+C0548,Medical Clinic,I need something for my medical clinic business. Can you help me?,Medium,Vague,Web App,"Patient records, Appointment system",Laravel + Vue.js
+C0549,Medical Clinic,"I want a desktop app for my medical clinic with features like Prescription history, Appointment system.",Low,Clear,Desktop App,"Prescription history, Appointment system",Electron + Node.js
+C0550,Bookstore,I need something for my bookstore business. Can you help me?,High,Vague,Web App,"Book suggestions, Online orders",MERN Stack
+C0551,Medical Clinic,"I want a mobile app for my medical clinic with features like Patient records, Prescription history.",Medium,Clear,Mobile App,"Patient records, Prescription history",Flutter + Firebase
+C0552,Freelancing Service,I need something for my freelancing service business. Can you help me?,High,Vague,Mobile App,"Chat system, Payment tracking",Flutter + Firebase
+C0553,E-commerce Store,"I want a web app for my e-commerce store with features like Product listing, Payment gateway.",High,Clear,Web App,"Product listing, Payment gateway",MERN Stack
+C0554,Medical Clinic,I need something for my medical clinic business. Can you help me?,High,Vague,Mobile App,"Prescription history, Patient records",Kotlin + Node.js
+C0555,Salon,I need something for my salon business. Can you help me?,Low,Vague,Desktop App,"Staff management, Push notifications",JavaFX + MySQL
+C0556,Event Management,I need something for my event management business. Can you help me?,Medium,Vague,Desktop App,"Client form, Budget calculator",C# .NET + SQL Server
+C0557,Salon,I need something for my salon business. Can you help me?,Medium,Vague,Mobile App,"Push notifications, Staff management",Kotlin + Node.js
+C0558,Salon,I need something for my salon business. Can you help me?,Low,Vague,Desktop App,"Push notifications, Appointment booking",Electron + Node.js
+C0559,Bookstore,"I want a desktop app for my bookstore with features like Online orders, Book suggestions.",High,Clear,Desktop App,"Online orders, Book suggestions",JavaFX + MySQL
+C0560,Gym,"I want a desktop app for my gym with features like Member login, Trainer scheduling.",Medium,Clear,Desktop App,"Member login, Trainer scheduling",JavaFX + MySQL
+C0561,Consultancy Agency,"I want a desktop app for my consultancy agency with features like Chat support, Client appointment.",Low,Clear,Desktop App,"Chat support, Client appointment",Electron + Node.js
+C0562,School,I need something for my school business. Can you help me?,High,Vague,Desktop App,"Attendance system, Student records",JavaFX + MySQL
+C0563,Bookstore,I need something for my bookstore business. Can you help me?,Low,Vague,Desktop App,"Book suggestions, Online orders",C# .NET + SQL Server
+C0564,Event Management,"I want a mobile app for my event management with features like Client form, Budget calculator.",Low,Clear,Mobile App,"Client form, Budget calculator",Kotlin + Node.js
+C0565,School,"I want a desktop app for my school with features like Student records, Attendance system.",Medium,Clear,Desktop App,"Student records, Attendance system",JavaFX + MySQL
+C0566,Gym,I need something for my gym business. Can you help me?,High,Vague,Mobile App,"Trainer scheduling, Workout tracker",Flutter + Firebase
+C0567,Salon,I need something for my salon business. Can you help me?,Low,Vague,Web App,"Push notifications, Appointment booking",Django + React
+C0568,School,"I want a mobile app for my school with features like Student records, Attendance system.",High,Clear,Mobile App,"Student records, Attendance system",Flutter + Firebase
+C0569,Event Management,"I want a mobile app for my event management with features like Client form, Event scheduling.",High,Clear,Mobile App,"Client form, Event scheduling",Kotlin + Node.js
+C0570,School,I need something for my school business. Can you help me?,Medium,Vague,Web App,"Attendance system, Student records",Django + React
+C0571,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Medium,Vague,Mobile App,"Chat support, Client appointment",React Native + Firebase
+C0572,Gym,I need something for my gym business. Can you help me?,Low,Vague,Mobile App,"Member login, Trainer scheduling",React Native + Firebase
+C0573,Medical Clinic,I need something for my medical clinic business. Can you help me?,Low,Vague,Desktop App,"Appointment system, Prescription history",JavaFX + MySQL
+C0574,Bookstore,"I want a web app for my bookstore with features like Book suggestions, Online orders.",Medium,Clear,Web App,"Book suggestions, Online orders",Laravel + Vue.js
+C0575,Freelancing Service,I need something for my freelancing service business. Can you help me?,Medium,Vague,Desktop App,"Chat system, Payment tracking",JavaFX + MySQL
+C0576,Event Management,"I want a desktop app for my event management with features like Budget calculator, Client form.",High,Clear,Desktop App,"Budget calculator, Client form",Electron + Node.js
+C0577,Medical Clinic,"I want a desktop app for my medical clinic with features like Patient records, Prescription history.",Low,Clear,Desktop App,"Patient records, Prescription history",C# .NET + SQL Server
+C0578,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Low,Vague,Desktop App,"Payment gateway, Cart system",Electron + Node.js
+C0579,Consultancy Agency,"I want a web app for my consultancy agency with features like Client appointment, Chat support.",Medium,Clear,Web App,"Client appointment, Chat support",MERN Stack
+C0580,Restaurant,"I want a desktop app for my restaurant with features like Menu ordering, Table booking.",Medium,Clear,Desktop App,"Menu ordering, Table booking",JavaFX + MySQL
+C0581,Gym,I need something for my gym business. Can you help me?,Low,Vague,Web App,"Trainer scheduling, Member login",Laravel + Vue.js
+C0582,E-commerce Store,"I want a web app for my e-commerce store with features like Product listing, Payment gateway.",Low,Clear,Web App,"Product listing, Payment gateway",Laravel + Vue.js
+C0583,Medical Clinic,"I want a desktop app for my medical clinic with features like Appointment system, Prescription history.",Low,Clear,Desktop App,"Appointment system, Prescription history",JavaFX + MySQL
+C0584,School,I need something for my school business. Can you help me?,Medium,Vague,Web App,"Result generation, Attendance system",MERN Stack
+C0585,Gym,"I want a web app for my gym with features like Member login, Workout tracker.",Low,Clear,Web App,"Member login, Workout tracker",Laravel + Vue.js
+C0586,E-commerce Store,"I want a web app for my e-commerce store with features like Product listing, Cart system.",Medium,Clear,Web App,"Product listing, Cart system",MERN Stack
+C0587,Freelancing Service,I need something for my freelancing service business. Can you help me?,Medium,Vague,Web App,"Payment tracking, Project board",MERN Stack
+C0588,E-commerce Store,I need something for my e-commerce store business. Can you help me?,High,Vague,Desktop App,"Payment gateway, Cart system",C# .NET + SQL Server
+C0589,Salon,I need something for my salon business. Can you help me?,Medium,Vague,Desktop App,"Staff management, Appointment booking",JavaFX + MySQL
+C0590,Bookstore,I need something for my bookstore business. Can you help me?,High,Vague,Mobile App,"Book suggestions, Inventory tracking",Kotlin + Node.js
+C0591,Bookstore,I need something for my bookstore business. Can you help me?,Low,Vague,Web App,"Inventory tracking, Book suggestions",MERN Stack
+C0592,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Low,Vague,Desktop App,"Chat support, Document upload",Electron + Node.js
+C0593,E-commerce Store,"I want a desktop app for my e-commerce store with features like Cart system, Payment gateway.",Low,Clear,Desktop App,"Cart system, Payment gateway",JavaFX + MySQL
+C0594,Event Management,"I want a desktop app for my event management with features like Event scheduling, Client form.",Low,Clear,Desktop App,"Event scheduling, Client form",JavaFX + MySQL
+C0595,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Low,Vague,Desktop App,"Document upload, Chat support",JavaFX + MySQL
+C0596,Gym,"I want a web app for my gym with features like Member login, Workout tracker.",Low,Clear,Web App,"Member login, Workout tracker",MERN Stack
+C0597,School,I need something for my school business. Can you help me?,Medium,Vague,Desktop App,"Attendance system, Student records",JavaFX + MySQL
+C0598,Event Management,"I want a web app for my event management with features like Client form, Event scheduling.",Low,Clear,Web App,"Client form, Event scheduling",Laravel + Vue.js
+C0599,Freelancing Service,"I want a mobile app for my freelancing service with features like Payment tracking, Project board.",High,Clear,Mobile App,"Payment tracking, Project board",Kotlin + Node.js
+C0600,E-commerce Store,"I want a desktop app for my e-commerce store with features like Product listing, Payment gateway.",Medium,Clear,Desktop App,"Product listing, Payment gateway",Electron + Node.js
+C0601,Freelancing Service,I need something for my freelancing service business. Can you help me?,Low,Vague,Web App,"Chat system, Payment tracking",MERN Stack
+C0602,Event Management,I need something for my event management business. Can you help me?,Medium,Vague,Web App,"Event scheduling, Client form",Laravel + Vue.js
+C0603,E-commerce Store,I need something for my e-commerce store business. Can you help me?,High,Vague,Desktop App,"Product listing, Payment gateway",C# .NET + SQL Server
+C0604,School,"I want a web app for my school with features like Attendance system, Result generation.",Low,Clear,Web App,"Attendance system, Result generation",Laravel + Vue.js
+C0605,E-commerce Store,"I want a mobile app for my e-commerce store with features like Payment gateway, Cart system.",High,Clear,Mobile App,"Payment gateway, Cart system",Kotlin + Node.js
+C0606,E-commerce Store,"I want a desktop app for my e-commerce store with features like Payment gateway, Cart system.",Low,Clear,Desktop App,"Payment gateway, Cart system",C# .NET + SQL Server
+C0607,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Low,Vague,Mobile App,"Product listing, Cart system",React Native + Firebase
+C0608,School,I need something for my school business. Can you help me?,Low,Vague,Web App,"Student records, Result generation",MERN Stack
+C0609,Bookstore,"I want a web app for my bookstore with features like Online orders, Book suggestions.",Low,Clear,Web App,"Online orders, Book suggestions",MERN Stack
+C0610,Salon,I need something for my salon business. Can you help me?,Low,Vague,Desktop App,"Staff management, Push notifications",Electron + Node.js
+C0611,E-commerce Store,"I want a desktop app for my e-commerce store with features like Cart system, Payment gateway.",High,Clear,Desktop App,"Cart system, Payment gateway",JavaFX + MySQL
+C0612,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Medium,Vague,Mobile App,"Product listing, Payment gateway",Kotlin + Node.js
+C0613,Salon,I need something for my salon business. Can you help me?,High,Vague,Mobile App,"Staff management, Appointment booking",Flutter + Firebase
+C0614,Bookstore,I need something for my bookstore business. Can you help me?,Low,Vague,Desktop App,"Online orders, Inventory tracking",Electron + Node.js
+C0615,Restaurant,"I want a web app for my restaurant with features like Online payment, Table booking.",Low,Clear,Web App,"Online payment, Table booking",Laravel + Vue.js
+C0616,Salon,I need something for my salon business. Can you help me?,Low,Vague,Web App,"Staff management, Appointment booking",Laravel + Vue.js
+C0617,Freelancing Service,"I want a web app for my freelancing service with features like Chat system, Payment tracking.",High,Clear,Web App,"Chat system, Payment tracking",Laravel + Vue.js
+C0618,Medical Clinic,I need something for my medical clinic business. Can you help me?,Low,Vague,Desktop App,"Appointment system, Patient records",C# .NET + SQL Server
+C0619,Salon,"I want a desktop app for my salon with features like Push notifications, Staff management.",High,Clear,Desktop App,"Push notifications, Staff management",C# .NET + SQL Server
+C0620,Medical Clinic,"I want a desktop app for my medical clinic with features like Prescription history, Appointment system.",Low,Clear,Desktop App,"Prescription history, Appointment system",C# .NET + SQL Server
+C0621,E-commerce Store,I need something for my e-commerce store business. Can you help me?,High,Vague,Web App,"Product listing, Cart system",Django + React
+C0622,Medical Clinic,I need something for my medical clinic business. Can you help me?,High,Vague,Web App,"Patient records, Prescription history",MERN Stack
+C0623,Consultancy Agency,"I want a desktop app for my consultancy agency with features like Document upload, Chat support.",Medium,Clear,Desktop App,"Document upload, Chat support",C# .NET + SQL Server
+C0624,Freelancing Service,"I want a desktop app for my freelancing service with features like Chat system, Project board.",High,Clear,Desktop App,"Chat system, Project board",Electron + Node.js
+C0625,Consultancy Agency,"I want a web app for my consultancy agency with features like Document upload, Chat support.",Medium,Clear,Web App,"Document upload, Chat support",Laravel + Vue.js
+C0626,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,High,Vague,Desktop App,"Document upload, Client appointment",JavaFX + MySQL
+C0627,Salon,I need something for my salon business. Can you help me?,Medium,Vague,Desktop App,"Appointment booking, Push notifications",C# .NET + SQL Server
+C0628,Medical Clinic,I need something for my medical clinic business. Can you help me?,High,Vague,Desktop App,"Patient records, Prescription history",Electron + Node.js
+C0629,Restaurant,"I want a mobile app for my restaurant with features like Online payment, Menu ordering.",High,Clear,Mobile App,"Online payment, Menu ordering",Flutter + Firebase
+C0630,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Medium,Vague,Desktop App,"Document upload, Chat support",Electron + Node.js
+C0631,Event Management,I need something for my event management business. Can you help me?,Medium,Vague,Web App,"Event scheduling, Client form",Laravel + Vue.js
+C0632,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,High,Vague,Web App,"Chat support, Document upload",Django + React
+C0633,Medical Clinic,"I want a web app for my medical clinic with features like Prescription history, Patient records.",Medium,Clear,Web App,"Prescription history, Patient records",Django + React
+C0634,School,"I want a web app for my school with features like Student records, Attendance system.",Low,Clear,Web App,"Student records, Attendance system",MERN Stack
+C0635,Consultancy Agency,"I want a web app for my consultancy agency with features like Chat support, Client appointment.",Low,Clear,Web App,"Chat support, Client appointment",Laravel + Vue.js
+C0636,Consultancy Agency,"I want a desktop app for my consultancy agency with features like Client appointment, Chat support.",Medium,Clear,Desktop App,"Client appointment, Chat support",JavaFX + MySQL
+C0637,Medical Clinic,I need something for my medical clinic business. Can you help me?,Low,Vague,Web App,"Appointment system, Patient records",Laravel + Vue.js
+C0638,Medical Clinic,"I want a desktop app for my medical clinic with features like Appointment system, Prescription history.",High,Clear,Desktop App,"Appointment system, Prescription history",C# .NET + SQL Server
+C0639,School,I need something for my school business. Can you help me?,Medium,Vague,Web App,"Attendance system, Result generation",MERN Stack
+C0640,Bookstore,I need something for my bookstore business. Can you help me?,High,Vague,Desktop App,"Inventory tracking, Book suggestions",C# .NET + SQL Server
+C0641,Gym,"I want a mobile app for my gym with features like Trainer scheduling, Member login.",High,Clear,Mobile App,"Trainer scheduling, Member login",Flutter + Firebase
+C0642,Gym,"I want a desktop app for my gym with features like Member login, Workout tracker.",High,Clear,Desktop App,"Member login, Workout tracker",JavaFX + MySQL
+C0643,Event Management,I need something for my event management business. Can you help me?,Low,Vague,Desktop App,"Budget calculator, Client form",Electron + Node.js
+C0644,Event Management,"I want a web app for my event management with features like Event scheduling, Budget calculator.",Medium,Clear,Web App,"Event scheduling, Budget calculator",Django + React
+C0645,School,I need something for my school business. Can you help me?,High,Vague,Web App,"Attendance system, Result generation",Django + React
+C0646,Event Management,"I want a desktop app for my event management with features like Budget calculator, Client form.",Low,Clear,Desktop App,"Budget calculator, Client form",C# .NET + SQL Server
+C0647,Salon,I need something for my salon business. Can you help me?,High,Vague,Mobile App,"Appointment booking, Staff management",React Native + Firebase
+C0648,Gym,"I want a mobile app for my gym with features like Member login, Workout tracker.",High,Clear,Mobile App,"Member login, Workout tracker",Kotlin + Node.js
+C0649,School,"I want a desktop app for my school with features like Result generation, Attendance system.",Medium,Clear,Desktop App,"Result generation, Attendance system",Electron + Node.js
+C0650,E-commerce Store,"I want a web app for my e-commerce store with features like Product listing, Cart system.",Medium,Clear,Web App,"Product listing, Cart system",MERN Stack
+C0651,School,"I want a mobile app for my school with features like Student records, Result generation.",Medium,Clear,Mobile App,"Student records, Result generation",Kotlin + Node.js
+C0652,Freelancing Service,"I want a web app for my freelancing service with features like Project board, Payment tracking.",High,Clear,Web App,"Project board, Payment tracking",Laravel + Vue.js
+C0653,Consultancy Agency,"I want a desktop app for my consultancy agency with features like Client appointment, Chat support.",High,Clear,Desktop App,"Client appointment, Chat support",JavaFX + MySQL
+C0654,Bookstore,"I want a web app for my bookstore with features like Book suggestions, Inventory tracking.",Low,Clear,Web App,"Book suggestions, Inventory tracking",MERN Stack
+C0655,Bookstore,I need something for my bookstore business. Can you help me?,Medium,Vague,Desktop App,"Online orders, Inventory tracking",C# .NET + SQL Server
+C0656,Gym,I need something for my gym business. Can you help me?,High,Vague,Desktop App,"Workout tracker, Trainer scheduling",JavaFX + MySQL
+C0657,Salon,I need something for my salon business. Can you help me?,High,Vague,Mobile App,"Staff management, Push notifications",React Native + Firebase
+C0658,Event Management,"I want a desktop app for my event management with features like Client form, Event scheduling.",Medium,Clear,Desktop App,"Client form, Event scheduling",JavaFX + MySQL
+C0659,Restaurant,I need something for my restaurant business. Can you help me?,High,Vague,Desktop App,"Menu ordering, Online payment",JavaFX + MySQL
+C0660,Freelancing Service,I need something for my freelancing service business. Can you help me?,High,Vague,Mobile App,"Project board, Chat system",Flutter + Firebase
+C0661,Salon,"I want a web app for my salon with features like Staff management, Appointment booking.",Medium,Clear,Web App,"Staff management, Appointment booking",Laravel + Vue.js
+C0662,Gym,I need something for my gym business. Can you help me?,Medium,Vague,Desktop App,"Trainer scheduling, Workout tracker",JavaFX + MySQL
+C0663,Salon,"I want a web app for my salon with features like Push notifications, Appointment booking.",Low,Clear,Web App,"Push notifications, Appointment booking",MERN Stack
+C0664,E-commerce Store,"I want a web app for my e-commerce store with features like Product listing, Payment gateway.",High,Clear,Web App,"Product listing, Payment gateway",Django + React
+C0665,Restaurant,"I want a mobile app for my restaurant with features like Table booking, Menu ordering.",Low,Clear,Mobile App,"Table booking, Menu ordering",Kotlin + Node.js
+C0666,E-commerce Store,I need something for my e-commerce store business. Can you help me?,High,Vague,Web App,"Cart system, Product listing",Django + React
+C0667,Salon,I need something for my salon business. Can you help me?,High,Vague,Web App,"Push notifications, Staff management",MERN Stack
+C0668,Event Management,"I want a mobile app for my event management with features like Client form, Event scheduling.",High,Clear,Mobile App,"Client form, Event scheduling",Kotlin + Node.js
+C0669,Consultancy Agency,"I want a web app for my consultancy agency with features like Chat support, Client appointment.",Medium,Clear,Web App,"Chat support, Client appointment",MERN Stack
+C0670,Gym,"I want a mobile app for my gym with features like Workout tracker, Trainer scheduling.",Medium,Clear,Mobile App,"Workout tracker, Trainer scheduling",Flutter + Firebase
+C0671,Salon,"I want a mobile app for my salon with features like Staff management, Push notifications.",Medium,Clear,Mobile App,"Staff management, Push notifications",Kotlin + Node.js
+C0672,Gym,I need something for my gym business. Can you help me?,Low,Vague,Desktop App,"Workout tracker, Trainer scheduling",JavaFX + MySQL
+C0673,School,"I want a mobile app for my school with features like Result generation, Attendance system.",High,Clear,Mobile App,"Result generation, Attendance system",Flutter + Firebase
+C0674,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Low,Vague,Mobile App,"Document upload, Client appointment",Flutter + Firebase
+C0675,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,High,Vague,Web App,"Client appointment, Document upload",Django + React
+C0676,Restaurant,"I want a mobile app for my restaurant with features like Menu ordering, Online payment.",Medium,Clear,Mobile App,"Menu ordering, Online payment",Flutter + Firebase
+C0677,School,I need something for my school business. Can you help me?,Low,Vague,Desktop App,"Attendance system, Student records",C# .NET + SQL Server
+C0678,Salon,"I want a desktop app for my salon with features like Staff management, Appointment booking.",Medium,Clear,Desktop App,"Staff management, Appointment booking",JavaFX + MySQL
+C0679,Freelancing Service,I need something for my freelancing service business. Can you help me?,High,Vague,Mobile App,"Chat system, Project board",Flutter + Firebase
+C0680,Bookstore,I need something for my bookstore business. Can you help me?,Medium,Vague,Desktop App,"Book suggestions, Inventory tracking",JavaFX + MySQL
+C0681,Event Management,I need something for my event management business. Can you help me?,Medium,Vague,Desktop App,"Client form, Budget calculator",JavaFX + MySQL
+C0682,Medical Clinic,I need something for my medical clinic business. Can you help me?,Medium,Vague,Desktop App,"Patient records, Prescription history",Electron + Node.js
+C0683,Freelancing Service,I need something for my freelancing service business. Can you help me?,High,Vague,Web App,"Project board, Payment tracking",Django + React
+C0684,Medical Clinic,I need something for my medical clinic business. Can you help me?,Low,Vague,Desktop App,"Appointment system, Prescription history",Electron + Node.js
+C0685,Medical Clinic,I need something for my medical clinic business. Can you help me?,High,Vague,Mobile App,"Appointment system, Patient records",React Native + Firebase
+C0686,Restaurant,I need something for my restaurant business. Can you help me?,Medium,Vague,Web App,"Menu ordering, Online payment",Laravel + Vue.js
+C0687,Bookstore,I need something for my bookstore business. Can you help me?,Medium,Vague,Desktop App,"Book suggestions, Inventory tracking",C# .NET + SQL Server
+C0688,School,"I want a mobile app for my school with features like Attendance system, Result generation.",Low,Clear,Mobile App,"Attendance system, Result generation",Flutter + Firebase
+C0689,Medical Clinic,"I want a mobile app for my medical clinic with features like Patient records, Prescription history.",High,Clear,Mobile App,"Patient records, Prescription history",Flutter + Firebase
+C0690,Bookstore,I need something for my bookstore business. Can you help me?,Low,Vague,Web App,"Book suggestions, Inventory tracking",MERN Stack
+C0691,Salon,I need something for my salon business. Can you help me?,High,Vague,Desktop App,"Appointment booking, Staff management",JavaFX + MySQL
+C0692,Event Management,"I want a desktop app for my event management with features like Budget calculator, Client form.",High,Clear,Desktop App,"Budget calculator, Client form",Electron + Node.js
+C0693,Salon,"I want a desktop app for my salon with features like Appointment booking, Staff management.",Low,Clear,Desktop App,"Appointment booking, Staff management",JavaFX + MySQL
+C0694,Bookstore,"I want a desktop app for my bookstore with features like Inventory tracking, Online orders.",High,Clear,Desktop App,"Inventory tracking, Online orders",JavaFX + MySQL
+C0695,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Low,Vague,Desktop App,"Payment gateway, Cart system",C# .NET + SQL Server
+C0696,Bookstore,"I want a desktop app for my bookstore with features like Online orders, Book suggestions.",Medium,Clear,Desktop App,"Online orders, Book suggestions",C# .NET + SQL Server
+C0697,Salon,I need something for my salon business. Can you help me?,Medium,Vague,Mobile App,"Staff management, Appointment booking",Flutter + Firebase
+C0698,Salon,"I want a desktop app for my salon with features like Staff management, Push notifications.",Medium,Clear,Desktop App,"Staff management, Push notifications",Electron + Node.js
+C0699,Event Management,I need something for my event management business. Can you help me?,Low,Vague,Desktop App,"Event scheduling, Client form",C# .NET + SQL Server
+C0700,School,"I want a desktop app for my school with features like Result generation, Attendance system.",Medium,Clear,Desktop App,"Result generation, Attendance system",Electron + Node.js
+C0701,Salon,I need something for my salon business. Can you help me?,Low,Vague,Desktop App,"Appointment booking, Staff management",Electron + Node.js
+C0702,Salon,I need something for my salon business. Can you help me?,Low,Vague,Desktop App,"Push notifications, Appointment booking",JavaFX + MySQL
+C0703,Restaurant,"I want a mobile app for my restaurant with features like Menu ordering, Online payment.",Low,Clear,Mobile App,"Menu ordering, Online payment",React Native + Firebase
+C0704,Event Management,I need something for my event management business. Can you help me?,Medium,Vague,Mobile App,"Client form, Event scheduling",Flutter + Firebase
+C0705,Event Management,I need something for my event management business. Can you help me?,High,Vague,Desktop App,"Event scheduling, Budget calculator",C# .NET + SQL Server
+C0706,Medical Clinic,I need something for my medical clinic business. Can you help me?,Low,Vague,Web App,"Patient records, Appointment system",Django + React
+C0707,School,I need something for my school business. Can you help me?,Medium,Vague,Mobile App,"Student records, Attendance system",React Native + Firebase
+C0708,Restaurant,"I want a mobile app for my restaurant with features like Table booking, Menu ordering.",High,Clear,Mobile App,"Table booking, Menu ordering",Flutter + Firebase
+C0709,Consultancy Agency,"I want a web app for my consultancy agency with features like Chat support, Document upload.",Medium,Clear,Web App,"Chat support, Document upload",Django + React
+C0710,School,"I want a web app for my school with features like Result generation, Attendance system.",Low,Clear,Web App,"Result generation, Attendance system",MERN Stack
+C0711,Freelancing Service,"I want a mobile app for my freelancing service with features like Payment tracking, Chat system.",Medium,Clear,Mobile App,"Payment tracking, Chat system",Flutter + Firebase
+C0712,Freelancing Service,I need something for my freelancing service business. Can you help me?,Medium,Vague,Mobile App,"Chat system, Payment tracking",React Native + Firebase
+C0713,Medical Clinic,I need something for my medical clinic business. Can you help me?,Low,Vague,Web App,"Prescription history, Appointment system",Django + React
+C0714,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,High,Vague,Desktop App,"Client appointment, Chat support",C# .NET + SQL Server
+C0715,Bookstore,I need something for my bookstore business. Can you help me?,Medium,Vague,Web App,"Online orders, Inventory tracking",Laravel + Vue.js
+C0716,E-commerce Store,I need something for my e-commerce store business. Can you help me?,High,Vague,Desktop App,"Cart system, Payment gateway",C# .NET + SQL Server
+C0717,Freelancing Service,"I want a desktop app for my freelancing service with features like Project board, Payment tracking.",Medium,Clear,Desktop App,"Project board, Payment tracking",C# .NET + SQL Server
+C0718,Medical Clinic,I need something for my medical clinic business. Can you help me?,High,Vague,Mobile App,"Appointment system, Patient records",Kotlin + Node.js
+C0719,Bookstore,"I want a web app for my bookstore with features like Inventory tracking, Book suggestions.",Low,Clear,Web App,"Inventory tracking, Book suggestions",Laravel + Vue.js
+C0720,Freelancing Service,I need something for my freelancing service business. Can you help me?,Medium,Vague,Desktop App,"Payment tracking, Chat system",C# .NET + SQL Server
+C0721,School,"I want a web app for my school with features like Attendance system, Student records.",Low,Clear,Web App,"Attendance system, Student records",Laravel + Vue.js
+C0722,Restaurant,I need something for my restaurant business. Can you help me?,High,Vague,Web App,"Menu ordering, Online payment",Laravel + Vue.js
+C0723,Gym,"I want a desktop app for my gym with features like Trainer scheduling, Workout tracker.",High,Clear,Desktop App,"Trainer scheduling, Workout tracker",Electron + Node.js
+C0724,Bookstore,I need something for my bookstore business. Can you help me?,Medium,Vague,Mobile App,"Online orders, Book suggestions",Kotlin + Node.js
+C0725,Restaurant,I need something for my restaurant business. Can you help me?,Low,Vague,Web App,"Menu ordering, Online payment",MERN Stack
+C0726,School,I need something for my school business. Can you help me?,Low,Vague,Web App,"Student records, Attendance system",MERN Stack
+C0727,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Low,Vague,Mobile App,"Client appointment, Document upload",Kotlin + Node.js
+C0728,Restaurant,"I want a mobile app for my restaurant with features like Menu ordering, Online payment.",Low,Clear,Mobile App,"Menu ordering, Online payment",Flutter + Firebase
+C0729,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,High,Vague,Mobile App,"Chat support, Client appointment",Kotlin + Node.js
+C0730,Salon,"I want a desktop app for my salon with features like Appointment booking, Push notifications.",High,Clear,Desktop App,"Appointment booking, Push notifications",Electron + Node.js
+C0731,Gym,"I want a mobile app for my gym with features like Workout tracker, Member login.",Medium,Clear,Mobile App,"Workout tracker, Member login",Kotlin + Node.js
+C0732,Freelancing Service,I need something for my freelancing service business. Can you help me?,Medium,Vague,Web App,"Chat system, Project board",Laravel + Vue.js
+C0733,Medical Clinic,I need something for my medical clinic business. Can you help me?,Low,Vague,Desktop App,"Prescription history, Patient records",C# .NET + SQL Server
+C0734,E-commerce Store,"I want a mobile app for my e-commerce store with features like Product listing, Payment gateway.",Medium,Clear,Mobile App,"Product listing, Payment gateway",React Native + Firebase
+C0735,Freelancing Service,I need something for my freelancing service business. Can you help me?,High,Vague,Web App,"Project board, Payment tracking",MERN Stack
+C0736,Medical Clinic,I need something for my medical clinic business. Can you help me?,High,Vague,Desktop App,"Patient records, Prescription history",JavaFX + MySQL
+C0737,Event Management,I need something for my event management business. Can you help me?,High,Vague,Mobile App,"Client form, Event scheduling",Flutter + Firebase
+C0738,School,"I want a desktop app for my school with features like Attendance system, Result generation.",Low,Clear,Desktop App,"Attendance system, Result generation",Electron + Node.js
+C0739,School,I need something for my school business. Can you help me?,High,Vague,Web App,"Result generation, Student records",MERN Stack
+C0740,Event Management,I need something for my event management business. Can you help me?,Medium,Vague,Desktop App,"Event scheduling, Client form",Electron + Node.js
+C0741,Salon,"I want a mobile app for my salon with features like Appointment booking, Staff management.",Medium,Clear,Mobile App,"Appointment booking, Staff management",Kotlin + Node.js
+C0742,E-commerce Store,I need something for my e-commerce store business. Can you help me?,High,Vague,Web App,"Payment gateway, Product listing",Django + React
+C0743,Bookstore,I need something for my bookstore business. Can you help me?,High,Vague,Desktop App,"Book suggestions, Online orders",JavaFX + MySQL
+C0744,School,"I want a desktop app for my school with features like Attendance system, Result generation.",Low,Clear,Desktop App,"Attendance system, Result generation",Electron + Node.js
+C0745,Medical Clinic,"I want a mobile app for my medical clinic with features like Patient records, Appointment system.",High,Clear,Mobile App,"Patient records, Appointment system",React Native + Firebase
+C0746,Bookstore,"I want a web app for my bookstore with features like Book suggestions, Online orders.",Medium,Clear,Web App,"Book suggestions, Online orders",Django + React
+C0747,Salon,I need something for my salon business. Can you help me?,Medium,Vague,Desktop App,"Appointment booking, Push notifications",JavaFX + MySQL
+C0748,Bookstore,I need something for my bookstore business. Can you help me?,Low,Vague,Mobile App,"Online orders, Book suggestions",Kotlin + Node.js
+C0749,Consultancy Agency,"I want a web app for my consultancy agency with features like Client appointment, Document upload.",High,Clear,Web App,"Client appointment, Document upload",Laravel + Vue.js
+C0750,Restaurant,I need something for my restaurant business. Can you help me?,Low,Vague,Web App,"Menu ordering, Table booking",Django + React
+C0751,School,"I want a web app for my school with features like Student records, Result generation.",Low,Clear,Web App,"Student records, Result generation",MERN Stack
+C0752,School,"I want a web app for my school with features like Attendance system, Student records.",Medium,Clear,Web App,"Attendance system, Student records",Django + React
+C0753,Freelancing Service,I need something for my freelancing service business. Can you help me?,High,Vague,Mobile App,"Payment tracking, Chat system",Flutter + Firebase
+C0754,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Medium,Vague,Desktop App,"Product listing, Cart system",C# .NET + SQL Server
+C0755,E-commerce Store,"I want a desktop app for my e-commerce store with features like Product listing, Cart system.",Low,Clear,Desktop App,"Product listing, Cart system",Electron + Node.js
+C0756,Event Management,I need something for my event management business. Can you help me?,High,Vague,Web App,"Budget calculator, Event scheduling",MERN Stack
+C0757,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Low,Vague,Mobile App,"Client appointment, Document upload",React Native + Firebase
+C0758,Restaurant,"I want a mobile app for my restaurant with features like Table booking, Menu ordering.",Medium,Clear,Mobile App,"Table booking, Menu ordering",React Native + Firebase
+C0759,E-commerce Store,"I want a web app for my e-commerce store with features like Cart system, Payment gateway.",Low,Clear,Web App,"Cart system, Payment gateway",MERN Stack
+C0760,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Low,Vague,Mobile App,"Payment gateway, Cart system",Flutter + Firebase
+C0761,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Medium,Vague,Mobile App,"Document upload, Chat support",React Native + Firebase
+C0762,Salon,"I want a desktop app for my salon with features like Push notifications, Staff management.",Low,Clear,Desktop App,"Push notifications, Staff management",C# .NET + SQL Server
+C0763,Gym,I need something for my gym business. Can you help me?,Low,Vague,Web App,"Trainer scheduling, Workout tracker",Django + React
+C0764,E-commerce Store,I need something for my e-commerce store business. Can you help me?,High,Vague,Desktop App,"Product listing, Payment gateway",JavaFX + MySQL
+C0765,Freelancing Service,"I want a desktop app for my freelancing service with features like Payment tracking, Project board.",Low,Clear,Desktop App,"Payment tracking, Project board",JavaFX + MySQL
+C0766,Salon,I need something for my salon business. Can you help me?,Medium,Vague,Mobile App,"Staff management, Appointment booking",Flutter + Firebase
+C0767,Medical Clinic,"I want a desktop app for my medical clinic with features like Prescription history, Patient records.",Medium,Clear,Desktop App,"Prescription history, Patient records",JavaFX + MySQL
+C0768,Salon,I need something for my salon business. Can you help me?,Low,Vague,Mobile App,"Push notifications, Staff management",Flutter + Firebase
+C0769,Gym,"I want a web app for my gym with features like Member login, Trainer scheduling.",Low,Clear,Web App,"Member login, Trainer scheduling",MERN Stack
+C0770,Gym,I need something for my gym business. Can you help me?,Medium,Vague,Web App,"Trainer scheduling, Member login",Django + React
+C0771,Restaurant,I need something for my restaurant business. Can you help me?,High,Vague,Mobile App,"Online payment, Menu ordering",Kotlin + Node.js
+C0772,Restaurant,I need something for my restaurant business. Can you help me?,Medium,Vague,Desktop App,"Table booking, Online payment",JavaFX + MySQL
+C0773,Restaurant,"I want a desktop app for my restaurant with features like Table booking, Menu ordering.",High,Clear,Desktop App,"Table booking, Menu ordering",Electron + Node.js
+C0774,School,"I want a web app for my school with features like Attendance system, Student records.",Low,Clear,Web App,"Attendance system, Student records",Laravel + Vue.js
+C0775,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,High,Vague,Desktop App,"Document upload, Chat support",C# .NET + SQL Server
+C0776,Medical Clinic,I need something for my medical clinic business. Can you help me?,Medium,Vague,Desktop App,"Appointment system, Patient records",JavaFX + MySQL
+C0777,Consultancy Agency,"I want a web app for my consultancy agency with features like Client appointment, Document upload.",High,Clear,Web App,"Client appointment, Document upload",MERN Stack
+C0778,Freelancing Service,I need something for my freelancing service business. Can you help me?,Low,Vague,Mobile App,"Project board, Payment tracking",Flutter + Firebase
+C0779,Consultancy Agency,"I want a web app for my consultancy agency with features like Client appointment, Chat support.",High,Clear,Web App,"Client appointment, Chat support",Laravel + Vue.js
+C0780,School,I need something for my school business. Can you help me?,Low,Vague,Mobile App,"Result generation, Attendance system",Kotlin + Node.js
+C0781,Bookstore,"I want a mobile app for my bookstore with features like Book suggestions, Inventory tracking.",High,Clear,Mobile App,"Book suggestions, Inventory tracking",Flutter + Firebase
+C0782,Restaurant,I need something for my restaurant business. Can you help me?,Medium,Vague,Mobile App,"Menu ordering, Online payment",Flutter + Firebase
+C0783,Event Management,I need something for my event management business. Can you help me?,Medium,Vague,Desktop App,"Budget calculator, Client form",Electron + Node.js
+C0784,Restaurant,I need something for my restaurant business. Can you help me?,Low,Vague,Web App,"Table booking, Online payment",Django + React
+C0785,Salon,"I want a web app for my salon with features like Appointment booking, Staff management.",High,Clear,Web App,"Appointment booking, Staff management",Laravel + Vue.js
+C0786,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Medium,Vague,Mobile App,"Product listing, Cart system",Flutter + Firebase
+C0787,Salon,"I want a web app for my salon with features like Staff management, Push notifications.",High,Clear,Web App,"Staff management, Push notifications",MERN Stack
+C0788,School,"I want a web app for my school with features like Attendance system, Result generation.",Low,Clear,Web App,"Attendance system, Result generation",MERN Stack
+C0789,Restaurant,"I want a mobile app for my restaurant with features like Menu ordering, Online payment.",High,Clear,Mobile App,"Menu ordering, Online payment",Kotlin + Node.js
+C0790,Event Management,"I want a desktop app for my event management with features like Client form, Budget calculator.",Medium,Clear,Desktop App,"Client form, Budget calculator",Electron + Node.js
+C0791,Gym,"I want a web app for my gym with features like Member login, Workout tracker.",Low,Clear,Web App,"Member login, Workout tracker",Laravel + Vue.js
+C0792,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Medium,Vague,Desktop App,"Chat support, Client appointment",JavaFX + MySQL
+C0793,Restaurant,I need something for my restaurant business. Can you help me?,Medium,Vague,Desktop App,"Table booking, Menu ordering",JavaFX + MySQL
+C0794,Freelancing Service,I need something for my freelancing service business. Can you help me?,Medium,Vague,Web App,"Payment tracking, Project board",Django + React
+C0795,Gym,I need something for my gym business. Can you help me?,Low,Vague,Mobile App,"Trainer scheduling, Workout tracker",React Native + Firebase
+C0796,Restaurant,I need something for my restaurant business. Can you help me?,Low,Vague,Web App,"Table booking, Menu ordering",MERN Stack
+C0797,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,High,Vague,Mobile App,"Client appointment, Chat support",Flutter + Firebase
+C0798,Bookstore,I need something for my bookstore business. Can you help me?,Low,Vague,Mobile App,"Inventory tracking, Online orders",React Native + Firebase
+C0799,Gym,"I want a web app for my gym with features like Member login, Workout tracker.",High,Clear,Web App,"Member login, Workout tracker",MERN Stack
+C0800,E-commerce Store,I need something for my e-commerce store business. Can you help me?,High,Vague,Web App,"Cart system, Payment gateway",Laravel + Vue.js
+C0801,School,"I want a web app for my school with features like Attendance system, Student records.",Low,Clear,Web App,"Attendance system, Student records",Django + React
+C0802,Consultancy Agency,"I want a web app for my consultancy agency with features like Chat support, Client appointment.",Low,Clear,Web App,"Chat support, Client appointment",Django + React
+C0803,Restaurant,I need something for my restaurant business. Can you help me?,Low,Vague,Web App,"Online payment, Menu ordering",Django + React
+C0804,Medical Clinic,I need something for my medical clinic business. Can you help me?,Low,Vague,Web App,"Appointment system, Patient records",Django + React
+C0805,Gym,I need something for my gym business. Can you help me?,Low,Vague,Web App,"Workout tracker, Member login",Laravel + Vue.js
+C0806,Consultancy Agency,"I want a mobile app for my consultancy agency with features like Document upload, Client appointment.",Low,Clear,Mobile App,"Document upload, Client appointment",React Native + Firebase
+C0807,Restaurant,I need something for my restaurant business. Can you help me?,Medium,Vague,Mobile App,"Menu ordering, Online payment",Flutter + Firebase
+C0808,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,High,Vague,Desktop App,"Client appointment, Document upload",JavaFX + MySQL
+C0809,Salon,"I want a web app for my salon with features like Push notifications, Appointment booking.",Low,Clear,Web App,"Push notifications, Appointment booking",Django + React
+C0810,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Medium,Vague,Web App,"Document upload, Client appointment",Django + React
+C0811,E-commerce Store,"I want a desktop app for my e-commerce store with features like Cart system, Payment gateway.",High,Clear,Desktop App,"Cart system, Payment gateway",C# .NET + SQL Server
+C0812,Salon,"I want a mobile app for my salon with features like Appointment booking, Staff management.",Low,Clear,Mobile App,"Appointment booking, Staff management",Flutter + Firebase
+C0813,Gym,I need something for my gym business. Can you help me?,Low,Vague,Mobile App,"Member login, Workout tracker",Flutter + Firebase
+C0814,School,"I want a web app for my school with features like Attendance system, Student records.",High,Clear,Web App,"Attendance system, Student records",MERN Stack
+C0815,Event Management,I need something for my event management business. Can you help me?,Medium,Vague,Mobile App,"Client form, Event scheduling",React Native + Firebase
+C0816,Freelancing Service,I need something for my freelancing service business. Can you help me?,Low,Vague,Desktop App,"Chat system, Payment tracking",C# .NET + SQL Server
+C0817,Restaurant,I need something for my restaurant business. Can you help me?,Low,Vague,Web App,"Online payment, Menu ordering",MERN Stack
+C0818,School,"I want a web app for my school with features like Result generation, Student records.",Medium,Clear,Web App,"Result generation, Student records",MERN Stack
+C0819,Medical Clinic,I need something for my medical clinic business. Can you help me?,Medium,Vague,Mobile App,"Patient records, Appointment system",Kotlin + Node.js
+C0820,Restaurant,I need something for my restaurant business. Can you help me?,Low,Vague,Web App,"Online payment, Menu ordering",Laravel + Vue.js
+C0821,Bookstore,"I want a web app for my bookstore with features like Online orders, Book suggestions.",Medium,Clear,Web App,"Online orders, Book suggestions",Laravel + Vue.js
+C0822,Event Management,I need something for my event management business. Can you help me?,Medium,Vague,Mobile App,"Client form, Budget calculator",Kotlin + Node.js
+C0823,Medical Clinic,I need something for my medical clinic business. Can you help me?,High,Vague,Web App,"Appointment system, Patient records",Django + React
+C0824,Event Management,"I want a web app for my event management with features like Budget calculator, Client form.",High,Clear,Web App,"Budget calculator, Client form",MERN Stack
+C0825,Gym,I need something for my gym business. Can you help me?,Low,Vague,Web App,"Trainer scheduling, Workout tracker",Django + React
+C0826,Bookstore,I need something for my bookstore business. Can you help me?,Low,Vague,Mobile App,"Online orders, Book suggestions",Kotlin + Node.js
+C0827,Freelancing Service,"I want a mobile app for my freelancing service with features like Project board, Chat system.",High,Clear,Mobile App,"Project board, Chat system",Flutter + Firebase
+C0828,Restaurant,I need something for my restaurant business. Can you help me?,Low,Vague,Web App,"Online payment, Table booking",Laravel + Vue.js
+C0829,Restaurant,I need something for my restaurant business. Can you help me?,High,Vague,Mobile App,"Table booking, Online payment",React Native + Firebase
+C0830,Medical Clinic,"I want a mobile app for my medical clinic with features like Appointment system, Prescription history.",High,Clear,Mobile App,"Appointment system, Prescription history",Flutter + Firebase
+C0831,Salon,"I want a desktop app for my salon with features like Appointment booking, Staff management.",Medium,Clear,Desktop App,"Appointment booking, Staff management",C# .NET + SQL Server
+C0832,School,I need something for my school business. Can you help me?,High,Vague,Desktop App,"Result generation, Attendance system",Electron + Node.js
+C0833,Medical Clinic,"I want a web app for my medical clinic with features like Patient records, Appointment system.",Medium,Clear,Web App,"Patient records, Appointment system",Django + React
+C0834,School,I need something for my school business. Can you help me?,Medium,Vague,Mobile App,"Student records, Result generation",React Native + Firebase
+C0835,Gym,I need something for my gym business. Can you help me?,High,Vague,Desktop App,"Member login, Trainer scheduling",C# .NET + SQL Server
+C0836,Freelancing Service,"I want a web app for my freelancing service with features like Project board, Payment tracking.",Low,Clear,Web App,"Project board, Payment tracking",Django + React
+C0837,Gym,I need something for my gym business. Can you help me?,High,Vague,Desktop App,"Member login, Trainer scheduling",Electron + Node.js
+C0838,Gym,I need something for my gym business. Can you help me?,Medium,Vague,Mobile App,"Workout tracker, Member login",React Native + Firebase
+C0839,Restaurant,"I want a desktop app for my restaurant with features like Online payment, Table booking.",Low,Clear,Desktop App,"Online payment, Table booking",JavaFX + MySQL
+C0840,E-commerce Store,"I want a web app for my e-commerce store with features like Product listing, Cart system.",Medium,Clear,Web App,"Product listing, Cart system",Django + React
+C0841,Salon,"I want a web app for my salon with features like Staff management, Push notifications.",Medium,Clear,Web App,"Staff management, Push notifications",Django + React
+C0842,Event Management,"I want a mobile app for my event management with features like Client form, Budget calculator.",Medium,Clear,Mobile App,"Client form, Budget calculator",Flutter + Firebase
+C0843,School,"I want a desktop app for my school with features like Attendance system, Result generation.",Medium,Clear,Desktop App,"Attendance system, Result generation",JavaFX + MySQL
+C0844,Salon,"I want a mobile app for my salon with features like Appointment booking, Push notifications.",Medium,Clear,Mobile App,"Appointment booking, Push notifications",React Native + Firebase
+C0845,E-commerce Store,I need something for my e-commerce store business. Can you help me?,High,Vague,Mobile App,"Product listing, Cart system",Kotlin + Node.js
+C0846,School,"I want a web app for my school with features like Student records, Result generation.",Low,Clear,Web App,"Student records, Result generation",Laravel + Vue.js
+C0847,Restaurant,"I want a web app for my restaurant with features like Menu ordering, Table booking.",Low,Clear,Web App,"Menu ordering, Table booking",Django + React
+C0848,Freelancing Service,I need something for my freelancing service business. Can you help me?,High,Vague,Desktop App,"Payment tracking, Project board",C# .NET + SQL Server
+C0849,E-commerce Store,"I want a desktop app for my e-commerce store with features like Cart system, Payment gateway.",High,Clear,Desktop App,"Cart system, Payment gateway",C# .NET + SQL Server
+C0850,Bookstore,"I want a desktop app for my bookstore with features like Book suggestions, Inventory tracking.",High,Clear,Desktop App,"Book suggestions, Inventory tracking",JavaFX + MySQL
+C0851,Restaurant,I need something for my restaurant business. Can you help me?,Medium,Vague,Desktop App,"Table booking, Menu ordering",JavaFX + MySQL
+C0852,School,I need something for my school business. Can you help me?,Medium,Vague,Web App,"Result generation, Attendance system",Django + React
+C0853,Salon,"I want a web app for my salon with features like Staff management, Push notifications.",Medium,Clear,Web App,"Staff management, Push notifications",MERN Stack
+C0854,Salon,I need something for my salon business. Can you help me?,High,Vague,Desktop App,"Push notifications, Appointment booking",C# .NET + SQL Server
+C0855,Salon,"I want a desktop app for my salon with features like Staff management, Appointment booking.",Medium,Clear,Desktop App,"Staff management, Appointment booking",JavaFX + MySQL
+C0856,Restaurant,I need something for my restaurant business. Can you help me?,Medium,Vague,Desktop App,"Table booking, Menu ordering",C# .NET + SQL Server
+C0857,Event Management,I need something for my event management business. Can you help me?,High,Vague,Mobile App,"Client form, Budget calculator",Flutter + Firebase
+C0858,Restaurant,"I want a mobile app for my restaurant with features like Online payment, Table booking.",High,Clear,Mobile App,"Online payment, Table booking",Kotlin + Node.js
+C0859,School,I need something for my school business. Can you help me?,High,Vague,Web App,"Attendance system, Result generation",MERN Stack
+C0860,Salon,"I want a web app for my salon with features like Staff management, Appointment booking.",High,Clear,Web App,"Staff management, Appointment booking",MERN Stack
+C0861,School,"I want a web app for my school with features like Student records, Result generation.",High,Clear,Web App,"Student records, Result generation",MERN Stack
+C0862,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,High,Vague,Desktop App,"Document upload, Client appointment",JavaFX + MySQL
+C0863,Bookstore,I need something for my bookstore business. Can you help me?,High,Vague,Desktop App,"Online orders, Inventory tracking",JavaFX + MySQL
+C0864,Salon,I need something for my salon business. Can you help me?,Medium,Vague,Web App,"Appointment booking, Staff management",Django + React
+C0865,Bookstore,"I want a web app for my bookstore with features like Inventory tracking, Book suggestions.",Medium,Clear,Web App,"Inventory tracking, Book suggestions",Django + React
+C0866,Gym,"I want a desktop app for my gym with features like Member login, Workout tracker.",Medium,Clear,Desktop App,"Member login, Workout tracker",JavaFX + MySQL
+C0867,Restaurant,"I want a desktop app for my restaurant with features like Online payment, Menu ordering.",High,Clear,Desktop App,"Online payment, Menu ordering",Electron + Node.js
+C0868,Salon,I need something for my salon business. Can you help me?,Low,Vague,Mobile App,"Push notifications, Appointment booking",Kotlin + Node.js
+C0869,Gym,I need something for my gym business. Can you help me?,High,Vague,Mobile App,"Trainer scheduling, Member login",React Native + Firebase
+C0870,Event Management,"I want a web app for my event management with features like Budget calculator, Client form.",Low,Clear,Web App,"Budget calculator, Client form",MERN Stack
+C0871,Salon,"I want a desktop app for my salon with features like Push notifications, Staff management.",High,Clear,Desktop App,"Push notifications, Staff management",C# .NET + SQL Server
+C0872,Salon,"I want a desktop app for my salon with features like Appointment booking, Staff management.",Medium,Clear,Desktop App,"Appointment booking, Staff management",Electron + Node.js
+C0873,Event Management,I need something for my event management business. Can you help me?,High,Vague,Desktop App,"Budget calculator, Event scheduling",C# .NET + SQL Server
+C0874,Freelancing Service,I need something for my freelancing service business. Can you help me?,Medium,Vague,Mobile App,"Chat system, Payment tracking",React Native + Firebase
+C0875,Bookstore,"I want a mobile app for my bookstore with features like Inventory tracking, Book suggestions.",High,Clear,Mobile App,"Inventory tracking, Book suggestions",Flutter + Firebase
+C0876,Freelancing Service,"I want a web app for my freelancing service with features like Project board, Chat system.",High,Clear,Web App,"Project board, Chat system",Django + React
+C0877,Freelancing Service,I need something for my freelancing service business. Can you help me?,Low,Vague,Web App,"Payment tracking, Chat system",MERN Stack
+C0878,E-commerce Store,"I want a web app for my e-commerce store with features like Product listing, Payment gateway.",Low,Clear,Web App,"Product listing, Payment gateway",Django + React
+C0879,Freelancing Service,I need something for my freelancing service business. Can you help me?,Medium,Vague,Mobile App,"Project board, Payment tracking",Flutter + Firebase
+C0880,Gym,I need something for my gym business. Can you help me?,High,Vague,Desktop App,"Member login, Workout tracker",Electron + Node.js
+C0881,Bookstore,I need something for my bookstore business. Can you help me?,Medium,Vague,Desktop App,"Online orders, Inventory tracking",Electron + Node.js
+C0882,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Medium,Vague,Mobile App,"Payment gateway, Product listing",Flutter + Firebase
+C0883,Event Management,I need something for my event management business. Can you help me?,Low,Vague,Desktop App,"Budget calculator, Event scheduling",C# .NET + SQL Server
+C0884,Gym,I need something for my gym business. Can you help me?,Low,Vague,Mobile App,"Workout tracker, Trainer scheduling",Flutter + Firebase
+C0885,Salon,"I want a desktop app for my salon with features like Appointment booking, Push notifications.",Low,Clear,Desktop App,"Appointment booking, Push notifications",JavaFX + MySQL
+C0886,Restaurant,"I want a desktop app for my restaurant with features like Menu ordering, Table booking.",Low,Clear,Desktop App,"Menu ordering, Table booking",JavaFX + MySQL
+C0887,Gym,I need something for my gym business. Can you help me?,Medium,Vague,Mobile App,"Member login, Workout tracker",Kotlin + Node.js
+C0888,Restaurant,"I want a desktop app for my restaurant with features like Menu ordering, Online payment.",Low,Clear,Desktop App,"Menu ordering, Online payment",C# .NET + SQL Server
+C0889,School,"I want a mobile app for my school with features like Student records, Attendance system.",Medium,Clear,Mobile App,"Student records, Attendance system",React Native + Firebase
+C0890,Bookstore,"I want a web app for my bookstore with features like Online orders, Inventory tracking.",Medium,Clear,Web App,"Online orders, Inventory tracking",Django + React
+C0891,Salon,I need something for my salon business. Can you help me?,High,Vague,Web App,"Appointment booking, Staff management",Django + React
+C0892,Medical Clinic,I need something for my medical clinic business. Can you help me?,Medium,Vague,Mobile App,"Appointment system, Prescription history",Kotlin + Node.js
+C0893,Event Management,"I want a web app for my event management with features like Event scheduling, Budget calculator.",High,Clear,Web App,"Event scheduling, Budget calculator",MERN Stack
+C0894,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Medium,Vague,Mobile App,"Payment gateway, Product listing",Flutter + Firebase
+C0895,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Low,Vague,Mobile App,"Document upload, Client appointment",Kotlin + Node.js
+C0896,Restaurant,I need something for my restaurant business. Can you help me?,Medium,Vague,Mobile App,"Table booking, Menu ordering",Kotlin + Node.js
+C0897,Gym,I need something for my gym business. Can you help me?,Medium,Vague,Desktop App,"Member login, Workout tracker",Electron + Node.js
+C0898,Restaurant,I need something for my restaurant business. Can you help me?,Low,Vague,Web App,"Table booking, Menu ordering",Laravel + Vue.js
+C0899,Medical Clinic,"I want a web app for my medical clinic with features like Patient records, Prescription history.",High,Clear,Web App,"Patient records, Prescription history",MERN Stack
+C0900,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Medium,Vague,Web App,"Document upload, Client appointment",Django + React
+C0901,Freelancing Service,I need something for my freelancing service business. Can you help me?,Medium,Vague,Web App,"Chat system, Project board",Laravel + Vue.js
+C0902,Salon,"I want a web app for my salon with features like Push notifications, Staff management.",High,Clear,Web App,"Push notifications, Staff management",Laravel + Vue.js
+C0903,School,I need something for my school business. Can you help me?,Medium,Vague,Mobile App,"Student records, Result generation",Flutter + Firebase
+C0904,Salon,"I want a web app for my salon with features like Appointment booking, Staff management.",High,Clear,Web App,"Appointment booking, Staff management",Django + React
+C0905,Medical Clinic,"I want a desktop app for my medical clinic with features like Appointment system, Prescription history.",Medium,Clear,Desktop App,"Appointment system, Prescription history",JavaFX + MySQL
+C0906,Salon,I need something for my salon business. Can you help me?,Low,Vague,Mobile App,"Appointment booking, Staff management",Kotlin + Node.js
+C0907,Event Management,I need something for my event management business. Can you help me?,High,Vague,Web App,"Client form, Budget calculator",Laravel + Vue.js
+C0908,Freelancing Service,"I want a web app for my freelancing service with features like Chat system, Payment tracking.",Medium,Clear,Web App,"Chat system, Payment tracking",Django + React
+C0909,Medical Clinic,I need something for my medical clinic business. Can you help me?,High,Vague,Web App,"Appointment system, Patient records",MERN Stack
+C0910,Salon,"I want a desktop app for my salon with features like Appointment booking, Staff management.",Low,Clear,Desktop App,"Appointment booking, Staff management",C# .NET + SQL Server
+C0911,Gym,"I want a desktop app for my gym with features like Workout tracker, Member login.",High,Clear,Desktop App,"Workout tracker, Member login",JavaFX + MySQL
+C0912,Bookstore,I need something for my bookstore business. Can you help me?,Low,Vague,Mobile App,"Book suggestions, Online orders",Flutter + Firebase
+C0913,School,"I want a web app for my school with features like Attendance system, Student records.",Low,Clear,Web App,"Attendance system, Student records",MERN Stack
+C0914,Bookstore,"I want a mobile app for my bookstore with features like Online orders, Inventory tracking.",High,Clear,Mobile App,"Online orders, Inventory tracking",Flutter + Firebase
+C0915,Bookstore,I need something for my bookstore business. Can you help me?,Medium,Vague,Desktop App,"Online orders, Inventory tracking",JavaFX + MySQL
+C0916,Gym,I need something for my gym business. Can you help me?,High,Vague,Desktop App,"Workout tracker, Trainer scheduling",JavaFX + MySQL
+C0917,Medical Clinic,"I want a desktop app for my medical clinic with features like Appointment system, Prescription history.",Low,Clear,Desktop App,"Appointment system, Prescription history",JavaFX + MySQL
+C0918,Gym,I need something for my gym business. Can you help me?,Medium,Vague,Mobile App,"Workout tracker, Trainer scheduling",Flutter + Firebase
+C0919,Freelancing Service,"I want a mobile app for my freelancing service with features like Project board, Chat system.",High,Clear,Mobile App,"Project board, Chat system",Flutter + Firebase
+C0920,Gym,"I want a web app for my gym with features like Workout tracker, Member login.",Low,Clear,Web App,"Workout tracker, Member login",Django + React
+C0921,Event Management,"I want a mobile app for my event management with features like Budget calculator, Client form.",Medium,Clear,Mobile App,"Budget calculator, Client form",React Native + Firebase
+C0922,School,I need something for my school business. Can you help me?,Medium,Vague,Desktop App,"Student records, Attendance system",C# .NET + SQL Server
+C0923,E-commerce Store,"I want a web app for my e-commerce store with features like Payment gateway, Cart system.",Low,Clear,Web App,"Payment gateway, Cart system",Laravel + Vue.js
+C0924,Freelancing Service,"I want a mobile app for my freelancing service with features like Payment tracking, Chat system.",Low,Clear,Mobile App,"Payment tracking, Chat system",Kotlin + Node.js
+C0925,Event Management,I need something for my event management business. Can you help me?,Medium,Vague,Desktop App,"Client form, Event scheduling",Electron + Node.js
+C0926,School,"I want a desktop app for my school with features like Result generation, Attendance system.",High,Clear,Desktop App,"Result generation, Attendance system",C# .NET + SQL Server
+C0927,Medical Clinic,I need something for my medical clinic business. Can you help me?,Medium,Vague,Mobile App,"Patient records, Prescription history",Flutter + Firebase
+C0928,Medical Clinic,I need something for my medical clinic business. Can you help me?,High,Vague,Mobile App,"Patient records, Appointment system",Flutter + Firebase
+C0929,Salon,"I want a web app for my salon with features like Staff management, Push notifications.",High,Clear,Web App,"Staff management, Push notifications",MERN Stack
+C0930,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Low,Vague,Mobile App,"Document upload, Chat support",Flutter + Firebase
+C0931,Salon,"I want a mobile app for my salon with features like Appointment booking, Staff management.",High,Clear,Mobile App,"Appointment booking, Staff management",Flutter + Firebase
+C0932,Bookstore,I need something for my bookstore business. Can you help me?,Medium,Vague,Desktop App,"Book suggestions, Inventory tracking",Electron + Node.js
+C0933,Bookstore,I need something for my bookstore business. Can you help me?,Medium,Vague,Desktop App,"Inventory tracking, Online orders",Electron + Node.js
+C0934,Consultancy Agency,"I want a mobile app for my consultancy agency with features like Chat support, Client appointment.",High,Clear,Mobile App,"Chat support, Client appointment",React Native + Firebase
+C0935,Consultancy Agency,"I want a desktop app for my consultancy agency with features like Document upload, Client appointment.",Medium,Clear,Desktop App,"Document upload, Client appointment",Electron + Node.js
+C0936,Restaurant,I need something for my restaurant business. Can you help me?,High,Vague,Mobile App,"Menu ordering, Table booking",React Native + Firebase
+C0937,Bookstore,"I want a mobile app for my bookstore with features like Online orders, Book suggestions.",Medium,Clear,Mobile App,"Online orders, Book suggestions",Flutter + Firebase
+C0938,Restaurant,"I want a desktop app for my restaurant with features like Online payment, Menu ordering.",Low,Clear,Desktop App,"Online payment, Menu ordering",Electron + Node.js
+C0939,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Medium,Vague,Mobile App,"Payment gateway, Cart system",React Native + Firebase
+C0940,Salon,"I want a desktop app for my salon with features like Appointment booking, Staff management.",High,Clear,Desktop App,"Appointment booking, Staff management",Electron + Node.js
+C0941,Gym,"I want a mobile app for my gym with features like Member login, Workout tracker.",High,Clear,Mobile App,"Member login, Workout tracker",Flutter + Firebase
+C0942,Bookstore,"I want a mobile app for my bookstore with features like Book suggestions, Inventory tracking.",High,Clear,Mobile App,"Book suggestions, Inventory tracking",Kotlin + Node.js
+C0943,Gym,"I want a mobile app for my gym with features like Workout tracker, Trainer scheduling.",Low,Clear,Mobile App,"Workout tracker, Trainer scheduling",Flutter + Firebase
+C0944,Event Management,I need something for my event management business. Can you help me?,Low,Vague,Web App,"Event scheduling, Client form",Laravel + Vue.js
+C0945,Event Management,"I want a web app for my event management with features like Client form, Budget calculator.",High,Clear,Web App,"Client form, Budget calculator",Django + React
+C0946,Medical Clinic,"I want a mobile app for my medical clinic with features like Appointment system, Patient records.",Low,Clear,Mobile App,"Appointment system, Patient records",Flutter + Firebase
+C0947,Bookstore,"I want a web app for my bookstore with features like Book suggestions, Online orders.",High,Clear,Web App,"Book suggestions, Online orders",Laravel + Vue.js
+C0948,Consultancy Agency,"I want a web app for my consultancy agency with features like Document upload, Chat support.",Low,Clear,Web App,"Document upload, Chat support",MERN Stack
+C0949,Consultancy Agency,"I want a web app for my consultancy agency with features like Chat support, Client appointment.",Medium,Clear,Web App,"Chat support, Client appointment",Laravel + Vue.js
+C0950,Freelancing Service,I need something for my freelancing service business. Can you help me?,Low,Vague,Web App,"Payment tracking, Chat system",Django + React
+C0951,Medical Clinic,I need something for my medical clinic business. Can you help me?,High,Vague,Mobile App,"Prescription history, Patient records",React Native + Firebase
+C0952,Freelancing Service,I need something for my freelancing service business. Can you help me?,High,Vague,Mobile App,"Chat system, Payment tracking",Flutter + Firebase
+C0953,School,"I want a desktop app for my school with features like Result generation, Attendance system.",High,Clear,Desktop App,"Result generation, Attendance system",JavaFX + MySQL
+C0954,Salon,"I want a desktop app for my salon with features like Staff management, Push notifications.",Medium,Clear,Desktop App,"Staff management, Push notifications",C# .NET + SQL Server
+C0955,Salon,I need something for my salon business. Can you help me?,Low,Vague,Mobile App,"Staff management, Appointment booking",Flutter + Firebase
+C0956,Gym,"I want a desktop app for my gym with features like Workout tracker, Member login.",High,Clear,Desktop App,"Workout tracker, Member login",JavaFX + MySQL
+C0957,School,"I want a desktop app for my school with features like Attendance system, Result generation.",Medium,Clear,Desktop App,"Attendance system, Result generation",JavaFX + MySQL
+C0958,Restaurant,I need something for my restaurant business. Can you help me?,Low,Vague,Desktop App,"Table booking, Menu ordering",Electron + Node.js
+C0959,Consultancy Agency,"I want a desktop app for my consultancy agency with features like Chat support, Client appointment.",Low,Clear,Desktop App,"Chat support, Client appointment",JavaFX + MySQL
+C0960,Event Management,I need something for my event management business. Can you help me?,Low,Vague,Mobile App,"Client form, Event scheduling",Flutter + Firebase
+C0961,Restaurant,"I want a desktop app for my restaurant with features like Online payment, Menu ordering.",Medium,Clear,Desktop App,"Online payment, Menu ordering",Electron + Node.js
+C0962,E-commerce Store,"I want a desktop app for my e-commerce store with features like Payment gateway, Cart system.",Low,Clear,Desktop App,"Payment gateway, Cart system",C# .NET + SQL Server
+C0963,School,I need something for my school business. Can you help me?,Medium,Vague,Web App,"Student records, Result generation",Django + React
+C0964,Freelancing Service,I need something for my freelancing service business. Can you help me?,High,Vague,Web App,"Chat system, Payment tracking",Laravel + Vue.js
+C0965,Bookstore,I need something for my bookstore business. Can you help me?,Medium,Vague,Desktop App,"Book suggestions, Online orders",Electron + Node.js
+C0966,Salon,I need something for my salon business. Can you help me?,High,Vague,Web App,"Push notifications, Staff management",Laravel + Vue.js
+C0967,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,Medium,Vague,Mobile App,"Document upload, Chat support",Flutter + Firebase
+C0968,Freelancing Service,"I want a desktop app for my freelancing service with features like Chat system, Project board.",High,Clear,Desktop App,"Chat system, Project board",Electron + Node.js
+C0969,Medical Clinic,I need something for my medical clinic business. Can you help me?,High,Vague,Web App,"Appointment system, Patient records",Django + React
+C0970,Restaurant,"I want a desktop app for my restaurant with features like Online payment, Table booking.",Low,Clear,Desktop App,"Online payment, Table booking",JavaFX + MySQL
+C0971,Restaurant,"I want a mobile app for my restaurant with features like Online payment, Table booking.",High,Clear,Mobile App,"Online payment, Table booking",Flutter + Firebase
+C0972,Salon,I need something for my salon business. Can you help me?,High,Vague,Web App,"Push notifications, Appointment booking",Django + React
+C0973,Bookstore,"I want a mobile app for my bookstore with features like Inventory tracking, Online orders.",Low,Clear,Mobile App,"Inventory tracking, Online orders",React Native + Firebase
+C0974,School,I need something for my school business. Can you help me?,High,Vague,Web App,"Result generation, Attendance system",Laravel + Vue.js
+C0975,Restaurant,I need something for my restaurant business. Can you help me?,Medium,Vague,Web App,"Online payment, Table booking",MERN Stack
+C0976,Bookstore,I need something for my bookstore business. Can you help me?,Low,Vague,Desktop App,"Book suggestions, Online orders",C# .NET + SQL Server
+C0977,Gym,"I want a mobile app for my gym with features like Trainer scheduling, Member login.",High,Clear,Mobile App,"Trainer scheduling, Member login",Kotlin + Node.js
+C0978,Medical Clinic,"I want a mobile app for my medical clinic with features like Patient records, Prescription history.",Medium,Clear,Mobile App,"Patient records, Prescription history",React Native + Firebase
+C0979,Medical Clinic,I need something for my medical clinic business. Can you help me?,High,Vague,Mobile App,"Patient records, Appointment system",Kotlin + Node.js
+C0980,Consultancy Agency,I need something for my consultancy agency business. Can you help me?,High,Vague,Desktop App,"Chat support, Document upload",C# .NET + SQL Server
+C0981,Consultancy Agency,"I want a web app for my consultancy agency with features like Document upload, Client appointment.",High,Clear,Web App,"Document upload, Client appointment",MERN Stack
+C0982,Restaurant,I need something for my restaurant business. Can you help me?,High,Vague,Mobile App,"Table booking, Menu ordering",React Native + Firebase
+C0983,Event Management,"I want a web app for my event management with features like Client form, Budget calculator.",High,Clear,Web App,"Client form, Budget calculator",Django + React
+C0984,E-commerce Store,"I want a mobile app for my e-commerce store with features like Product listing, Cart system.",High,Clear,Mobile App,"Product listing, Cart system",Kotlin + Node.js
+C0985,Consultancy Agency,"I want a web app for my consultancy agency with features like Client appointment, Document upload.",Medium,Clear,Web App,"Client appointment, Document upload",Django + React
+C0986,Bookstore,I need something for my bookstore business. Can you help me?,Low,Vague,Desktop App,"Inventory tracking, Online orders",Electron + Node.js
+C0987,Gym,I need something for my gym business. Can you help me?,Low,Vague,Desktop App,"Workout tracker, Member login",JavaFX + MySQL
+C0988,Freelancing Service,I need something for my freelancing service business. Can you help me?,High,Vague,Mobile App,"Project board, Chat system",React Native + Firebase
+C0989,Salon,I need something for my salon business. Can you help me?,High,Vague,Web App,"Staff management, Appointment booking",MERN Stack
+C0990,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Medium,Vague,Web App,"Product listing, Cart system",Django + React
+C0991,Bookstore,I need something for my bookstore business. Can you help me?,Medium,Vague,Web App,"Online orders, Book suggestions",Django + React
+C0992,Event Management,"I want a web app for my event management with features like Event scheduling, Client form.",Medium,Clear,Web App,"Event scheduling, Client form",Django + React
+C0993,E-commerce Store,I need something for my e-commerce store business. Can you help me?,Medium,Vague,Desktop App,"Payment gateway, Product listing",C# .NET + SQL Server
+C0994,Medical Clinic,"I want a web app for my medical clinic with features like Patient records, Prescription history.",Medium,Clear,Web App,"Patient records, Prescription history",MERN Stack
+C0995,School,"I want a web app for my school with features like Attendance system, Student records.",Medium,Clear,Web App,"Attendance system, Student records",Django + React
+C0996,Medical Clinic,I need something for my medical clinic business. Can you help me?,Low,Vague,Web App,"Appointment system, Patient records",MERN Stack
+C0997,School,"I want a mobile app for my school with features like Attendance system, Student records.",Low,Clear,Mobile App,"Attendance system, Student records",Flutter + Firebase
+C0998,E-commerce Store,"I want a desktop app for my e-commerce store with features like Cart system, Product listing.",High,Clear,Desktop App,"Cart system, Product listing",Electron + Node.js
+C0999,Medical Clinic,I need something for my medical clinic business. Can you help me?,Medium,Vague,Desktop App,"Patient records, Prescription history",Electron + Node.js
+C1000,Bookstore,"I want a web app for my bookstore with features like Inventory tracking, Online orders.",Low,Clear,Web App,"Inventory tracking, Online orders",MERN Stack
